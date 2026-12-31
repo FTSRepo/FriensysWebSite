@@ -8,7 +8,7 @@ import { buildBreadcrumbSchema, buildOrganizationSchema } from "@/lib/schema";
 export const metadata = buildMetadata({
   title: "Our Customers — Schools That Trust Friensys",
   description:
-    "300+ schools across India manage fees, attendance, and academics on Friensys. See who we work with.",
+    "Schools across India manage fees, attendance, and academics on Friensys. See who we work with.",
   path: "/customers",
 });
 
@@ -113,7 +113,7 @@ export default function CustomersPage() {
       )}
 
       <CTASection
-        title="Join 300+ schools running on Friensys"
+        title="Join the schools running on Friensys"
         subtitle="Get a personalised demo tailored to your school size and requirements."
         primaryLabel="Request a demo"
         primaryHref="/contact?intent=demo"

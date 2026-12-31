@@ -49,7 +49,6 @@ export function buildSoftwareApplicationSchema() {
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web, Android, iOS",
     offers: { "@type": "Offer", price: "0", priceCurrency: "INR", description: "Contact for pricing" },
-    aggregateRating: { "@type": "AggregateRating", ratingValue: "4.7", reviewCount: "86" },
     url: site.url,
   };
 }

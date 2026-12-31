@@ -2,7 +2,7 @@ export const site = {
   name: "Friensys",
   tagline: "Operations-first. AI where it matters. DPDPA-aligned.",
   description:
-    "School ERP trusted by 300+ schools across India, plus CRM, AI and workflow software for distributors, lenders and brands.",
+    "School ERP trusted by schools across India, plus CRM, AI and workflow software for distributors, lenders and brands.",
   url: "https://friensys.com",
   legalName: "Friensys Info Labs",
   address: {

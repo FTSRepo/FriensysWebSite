@@ -27,7 +27,7 @@ const reasons = [
   {
     icon: "🔒",
     title: "Enterprise security",
-    body: "Encryption at rest and in transit, role-based access, audit logs and daily backups, hosted on AWS Mumbai. ISO 27001 certification is in progress.",
+    body: "Encryption at rest and in transit, role-based access, audit logs and daily backups, hosted on AWS Mumbai.",
     span: "col-span-2",
   },
   {

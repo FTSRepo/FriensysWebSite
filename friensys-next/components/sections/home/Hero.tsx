@@ -7,7 +7,6 @@ import { TerminalStat } from "@/components/ui/TerminalStat";
 import { fadeUp, stagger } from "@/lib/motion";
 
 const heroStats = [
-  { value: "300+", label: "schools live" },
   { value: "40+", label: "ERP modules" },
   { value: "8+", label: "years in production" },
 ];

@@ -14,7 +14,7 @@ export function GET() {
 
 - Founded: 2017
 - HQ: Greater Noida, Uttar Pradesh, India
-- Customers: 300+ schools
+- Customers: schools across India
 - Tech: Cloud-hosted, mobile-first, accessible on any device
 
 ## Products

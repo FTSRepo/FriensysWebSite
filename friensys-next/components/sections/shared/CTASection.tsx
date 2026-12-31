@@ -16,7 +16,7 @@ interface CTASectionProps {
 
 export function CTASection({
   title = "Ready to transform your school?",
-  subtitle = "Join 300+ schools already running on Friensys. Book a free 30-minute demo — no commitment, no credit card.",
+  subtitle = "Join the schools already running on Friensys. Book a free 30-minute demo — no commitment, no credit card.",
   primaryLabel = "Book a free demo",
   primaryHref = "/contact",
   secondaryLabel = "View pricing",

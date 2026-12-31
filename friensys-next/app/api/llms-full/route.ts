@@ -17,7 +17,7 @@ export function GET() {
 
 Friensys is a cloud-based School ERP (Enterprise Resource Planning) platform designed for Indian K-12 schools. It provides an integrated suite of modules for managing all aspects of school administration: fee collection, attendance tracking, academic records, timetable scheduling, library management, and parent communication.
 
-Founded in 2017, Friensys serves 300+ schools ranging from 200 to 3,000+ students. The platform is DPDPA-aligned and supports access from desktop, tablet, and mobile devices.
+Founded in 2017, Friensys serves schools ranging from 200 to 3,000+ students. The platform is DPDPA-aligned and supports access from desktop, tablet, and mobile devices.
 
 ## Products
 

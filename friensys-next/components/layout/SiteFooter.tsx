@@ -28,13 +28,12 @@ export function SiteFooter() {
               {site.tagline}
             </p>
             <p className="text-xs text-text-muted leading-relaxed mb-5">
-              Friensys is a school ERP platform serving 300+ schools across
+              Friensys is a school ERP platform serving schools across
               India. We also make CRM, AI and workflow applications for other
               businesses. Built by Friensys Info Labs, Greater Noida, since 2017.
             </p>
             <div className="flex flex-wrap gap-2">
               <Badge variant="dpdpa">DPDPA aligned</Badge>
-              <Badge variant="iso">ISO 27001 in progress</Badge>
               <Badge variant="aws">AWS Mumbai</Badge>
             </div>
           </div>
