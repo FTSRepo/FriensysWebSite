@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 import {
@@ -191,24 +190,16 @@ export function DetailPage({ page, section, extra, caseIndustry }: DetailPagePro
                 <Link
                   key={p.slug}
                   href={p.slug === "school-erp" ? "/school-erp" : `/products/${p.slug}`}
-                  className="group overflow-hidden rounded-[var(--radius-xl)] border border-border-subtle bg-bg-base transition-shadow hover:shadow-md"
+                  className="group flex flex-col rounded-[var(--radius-xl)] border border-border-subtle bg-bg-base p-6 transition-shadow hover:shadow-md"
                 >
-                  <div className="relative h-40 w-full overflow-hidden border-b border-border-subtle">
-                    <Image
-                      src={p.hero}
-                      alt={`${p.name} screenshot`}
-                      fill
-                      sizes="(max-width: 640px) 100vw, 33vw"
-                      className="object-cover object-top"
-                    />
+                  <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-[var(--radius-md)] bg-accent-primary/10 text-accent-primary">
+                    <DynIcon name={p.icon} className="h-6 w-6" aria-hidden="true" />
                   </div>
-                  <div className="p-5">
-                    <h3 className="font-semibold text-text-primary">{p.name}</h3>
-                    <p className="mt-1 text-sm text-text-secondary">{p.tagline}</p>
-                    <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-accent-primary">
-                      See the platform <ArrowRight className="h-4 w-4" />
-                    </span>
-                  </div>
+                  <h3 className="font-semibold text-text-primary">{p.name}</h3>
+                  <p className="mt-1 text-sm text-text-secondary">{p.tagline}</p>
+                  <span className="mt-auto inline-flex items-center gap-1 pt-4 text-sm font-semibold text-accent-primary">
+                    See the platform <ArrowRight className="h-4 w-4" />
+                  </span>
                 </Link>
               ))}
             </div>
