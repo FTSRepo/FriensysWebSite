@@ -15,7 +15,7 @@ export const metadata = buildMetadata({
 
 /* Services for customers of our own products (previously the whole of /services). */
 const productServices = [
-  { title: "Implementation", body: "A dedicated engineer owns onboarding: configuration, parallel run and go-live in 4–8 weeks." },
+  { title: "Implementation", body: "A dedicated engineer owns onboarding: configuration, parallel run and go-live, on a timeline agreed with you." },
   { title: "Data migration", body: "From Excel, Tally or any previous system — we transform, validate and import." },
   { title: "Training", body: "Role-based training on-site or remote, with recordings for staff who join later." },
   { title: "Customisation", body: "Custom reports, workflows and integrations that fit cleanly with the core platform." },

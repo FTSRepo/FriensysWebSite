@@ -5,7 +5,7 @@
       "school": "Delhi Public School",
       "city": "Delhi",
       "title": "From 3 hours to 30 seconds: how DPS automated daily fee reconciliation",
-      "summary": "Daily collection reports across 1,400 students used to take 3 hours of clerical work. After Friensys, the principal sees them at her desk by 9:30 AM, end of day.",
+      "summary": "Daily collection reports across 1,400 students used to take 3 hours of clerical work. After Friensys, the principal sees them at her desk by 9:30 AM.",
       "stats": [
         {
           "label": "Time saved per day",
@@ -173,7 +173,7 @@
         "Administrators lose hours to attendance, report cards and fee follow-ups"
       ],
       "solution": [
-        "A modular platform of 40+ modules, from admissions to graduation",
+        "A modular platform of 35+ modules, from admissions to graduation",
         "Parent, student and teacher mobile app and an admissions CRM",
         "AI-enabled attendance and automatic grade-card generation, live in production",
         "Cloud hosting, DPDPA-aligned data handling, and support for every customer"
@@ -194,7 +194,7 @@
         },
         {
           "label": "ERP modules",
-          "value": "40+"
+          "value": "35+"
         }
       ]
     }
