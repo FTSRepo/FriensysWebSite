@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import { getProducts, getServices } from "@/lib/content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { AuroraButton } from "@/components/ui/AuroraButton";
+import { DynIcon } from "@/components/ui/DynIcon";
 import { CTASection } from "@/components/sections/shared/CTASection";
 import { Leadership } from "@/components/sections/home/Leadership";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -11,115 +15,202 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = buildMetadata({
   title: "About Friensys Info Labs — Building Software Since 2017",
   description:
-    "Friensys Info Labs is a founder-led AI and software engineering company in Greater Noida, building production software since 2017 for 100+ organisations.",
+    "Friensys Info Labs is a founder-led AI and software engineering company in Greater Noida. We build software for growing businesses and run our own products.",
   path: "/about",
 });
 
-const timeline = [
-  { year: "2017", event: "Product development begins in Greater Noida. First School ERP deployment." },
-  { year: "2018", event: "Parent app launched — first school to give parents a branded mobile experience." },
-  { year: "2019", event: "100 schools milestone. CBSE + ICSE report card automation shipped." },
-  { year: "2020", event: "Online class module released during COVID-19 school closures." },
-  { year: "2021", event: "DigitechNomads partnership formalized for enterprise channel sales." },
-  { year: "2022", event: "Company incorporated as Friensys Info Labs. Transport GPS integration + Fee Gateway (online payments) launched." },
-  { year: "2023", event: "200 schools. OD-SAS device test monitoring and Customer Loyalty platform released." },
-  { year: "2024", event: "100+ schools. Education CRM + admin-AI roadmap announced." },
-  { year: "2025", event: "DPDPA compliance posture hardened." },
+const facts = [
+  { label: "Building since", value: "2017" },
+  { label: "Incorporated", value: "2022" },
+  { label: "Based in", value: "Greater Noida, India" },
+  { label: "Led by", value: "Vikram Kumar and Nidhi Priya" },
 ];
 
+const beliefs = [
+  {
+    title: "Start with one problem",
+    body: "We write down the business problem and the number it should move before we talk about technology.",
+  },
+  {
+    title: "Agree the price first",
+    body: "Scope, timeline and cost are fixed before we write code, and you see working software every week.",
+  },
+  {
+    title: "Keep people in charge of AI",
+    body: "A person approves anything that touches your customers or your money.",
+  },
+];
+
+const timeline = [
+  { year: "2017", event: "Product development begins in Greater Noida, with the first School ERP deployment." },
+  { year: "2018", event: "Branded parent app launched." },
+  { year: "2019", event: "CBSE and ICSE report card automation shipped." },
+  { year: "2020", event: "Online class module released during the COVID-19 school closures." },
+  { year: "2021", event: "Partnership with DigitechNomads for enterprise sales." },
+  { year: "2022", event: "Incorporated as Friensys Info Labs. Transport GPS and online fee payments launched." },
+  { year: "2023", event: "OD-SAS device test monitoring and the Customer Loyalty platform released." },
+  { year: "2024", event: "Education CRM announced, along with our plans for AI in school administration." },
+];
+
+const productSlugs = ["school-erp", "education-crm", "customer-loyalty", "escalation", "odsas"];
+
 export default function AboutPage() {
+  const products = getProducts().filter((p) => productSlugs.includes(p.slug));
+
   return (
     <>
       <JsonLd data={buildLocalBusinessSchema()} />
 
-      <section className="py-24 sm:py-32">
-        <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center">
+      <section className="py-20 sm:py-28">
+        <div className="mx-auto grid max-w-[1200px] gap-12 px-4 sm:px-6 lg:grid-cols-[3fr_2fr] lg:items-center lg:px-8">
+          <div>
             <SectionHeading
               as="h1"
-              label="About"
-              title="Software and AI that businesses depend on. Building in Greater Noida since 2017."
-              subtitle="We're Friensys Info Labs — a founder-led team that builds custom software and AI for startups, SMEs and mid-size businesses, and runs its own products used by 100+ institutions."
+              align="left"
+              title="We build software for businesses, and run our own"
+              subtitle="Friensys Info Labs is a founder-led team in Greater Noida. We build custom software and AI for startups, SMEs and mid-size businesses."
             />
-            <div className="mt-8 flex flex-wrap justify-center gap-4">
+            <div className="mt-8 flex flex-wrap gap-4">
               <AuroraButton href="/contact?intent=consultation">Book a free consultation</AuroraButton>
-              <AuroraButton href="/case-studies" variant="outline">See our work</AuroraButton>
+              <AuroraButton href="/case-studies" variant="outline">
+                See our work
+              </AuroraButton>
             </div>
           </div>
+          <dl className="divide-y divide-border-subtle rounded-[var(--radius-xl)] border border-border-subtle bg-bg-elevated px-7 shadow-sm">
+            {facts.map(({ label, value }) => (
+              <div key={label} className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 py-5">
+                <dt className="text-sm text-text-secondary">{label}</dt>
+                <dd className="font-semibold text-text-primary">{value}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 
-      <section className="bg-bg-elevated py-24">
-        <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-16 lg:grid-cols-2 lg:items-start">
-            <div>
-              <h2 className="text-2xl font-bold text-text-primary mb-4">Our story</h2>
-              <p className="text-text-secondary leading-relaxed">
-                Friensys was co-founded by Vikram Kumar, our CTO — a software architect with 20+ years of enterprise delivery, including web applications for Microsoft India and Redington (Dubai) — and Nidhi Priya, who leads digital marketing and operations. Together they set out to bring that standard of engineering to institutions and growing businesses.
-              </p>
-              <p className="mt-4 text-text-secondary leading-relaxed">
-                We started with schools: the first version of our ERP ran a single school in Greater Noida. Today our products run admissions, fees and operations for 100+ institutions — alongside loyalty, helpdesk and test-monitoring platforms for retail and manufacturing businesses.
-              </p>
-              <p className="mt-4 text-text-secondary leading-relaxed">
-                Running our own products in production is what makes us a safer partner for yours. Today we build custom software, MVPs and AI solutions — agents, document AI, knowledge assistants and predictive analytics — and we modernise and support the systems businesses already rely on. Our founders lead agentic and generative AI work personally, with AI engineers in-house to build and run it.
-              </p>
-            </div>
-
-            <div>
-              <h2 className="text-2xl font-bold text-text-primary mb-4">What we do</h2>
-              <ul className="space-y-3 text-text-secondary">
-                <li><strong className="text-text-primary">AI & ML solutions</strong> — agents, document AI, RAG assistants, predictive analytics.</li>
-                <li><strong className="text-text-primary">Custom software & MVPs</strong> — web, mobile and SaaS products built from scratch.</li>
-                <li><strong className="text-text-primary">Modernisation & support</strong> — legacy upgrades, cloud, AMC and dedicated teams.</li>
-                <li><strong className="text-text-primary">Technology consulting</strong> — CTO-as-a-service and AI opportunity audits.</li>
-                <li><strong className="text-text-primary">Our own products</strong> — School ERP, Education CRM, Loyalty, Escalation, OD-SAS.</li>
-              </ul>
-            </div>
+      <section className="border-y border-border-subtle bg-bg-elevated py-20">
+        <div className="mx-auto grid max-w-[1200px] gap-8 px-4 sm:px-6 lg:grid-cols-[2fr_3fr] lg:gap-16 lg:px-8">
+          <h2 className="text-3xl font-bold leading-tight text-text-primary sm:text-4xl">
+            It started with one school
+          </h2>
+          <div className="space-y-5 text-lg leading-relaxed text-text-secondary">
+            <p>
+              School offices were losing hours every day to fee reconciliation, attendance registers
+              and report cards. We built the first version of our School ERP to take that work off
+              their hands, and it went live at a school in Greater Noida.
+            </p>
+            <p>
+              Running that product taught us what happens after launch: the support calls, the odd
+              cases, the changes nobody planned for. We went on to build platforms for admissions,
+              customer loyalty, complaint handling and device testing.
+            </p>
+            <p>
+              Today we bring that experience to other companies. We build new products and AI
+              solutions, and we modernise and support the systems businesses already rely on.
+            </p>
           </div>
         </div>
       </section>
 
       <Leadership title="Meet the founders" />
 
-      <section className="py-24">
-        <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-          <SectionHeading label="8-year arc" title="From one school to 100+ institutions." className="mb-16" />
-          <div className="mx-auto max-w-2xl">
-            <ol className="relative border-l border-border-subtle space-y-8">
-              {timeline.map(({ year, event }) => (
-                <li key={year} className="pl-8">
-                  <span className="absolute -left-[9px] flex h-4 w-4 items-center justify-center rounded-full border border-border-strong bg-bg-base">
-                    <span className="h-1.5 w-1.5 rounded-full bg-accent-primary" />
-                  </span>
-                  <time className="text-xs font-semibold uppercase tracking-widest text-accent-primary">
-                    {year}
-                  </time>
-                  <p className="mt-1 text-sm text-text-secondary">{event}</p>
-                </li>
-              ))}
-            </ol>
+      <section className="border-y border-border-subtle bg-bg-elevated py-20">
+        <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+          <h2 className="mb-12 text-3xl font-bold text-text-primary sm:text-4xl">What we do</h2>
+          <div className="grid gap-12 lg:grid-cols-[3fr_2fr] lg:gap-16">
+            <div>
+              <h3 className="mb-4 font-semibold text-text-primary">For your business</h3>
+              <ul className="divide-y divide-border-subtle border-y border-border-subtle">
+                {getServices().map((s) => (
+                  <li key={s.slug}>
+                    <Link href={`/services/${s.slug}`} className="group flex items-start gap-4 py-5">
+                      <DynIcon
+                        name={s.icon}
+                        className="mt-0.5 h-5 w-5 shrink-0 text-accent-primary"
+                        aria-hidden="true"
+                      />
+                      <span className="flex-1">
+                        <span className="block font-semibold text-text-primary group-hover:text-accent-primary">
+                          {s.name}
+                        </span>
+                        <span className="mt-1 block text-sm leading-relaxed text-text-secondary">
+                          {s.short}
+                        </span>
+                      </span>
+                      <ArrowRight
+                        className="mt-1 h-4 w-4 shrink-0 text-text-muted group-hover:text-accent-primary"
+                        aria-hidden="true"
+                      />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3 className="mb-4 font-semibold text-text-primary">Products we own and run</h3>
+              <ul className="divide-y divide-border-subtle border-y border-border-subtle">
+                {products.map((p) => (
+                  <li key={p.slug}>
+                    <Link
+                      href={`/products/${p.slug}`}
+                      className="group flex items-center gap-4 py-5 font-semibold text-text-primary hover:text-accent-primary"
+                    >
+                      <DynIcon
+                        name={p.icon}
+                        className="h-5 w-5 shrink-0 text-accent-primary"
+                        aria-hidden="true"
+                      />
+                      <span className="flex-1">{p.name}</span>
+                      <ArrowRight
+                        className="h-4 w-4 shrink-0 text-text-muted group-hover:text-accent-primary"
+                        aria-hidden="true"
+                      />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>
 
-      <section className="bg-bg-elevated py-24">
-        <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center">
-            <h2 className="text-2xl font-bold text-text-primary">DigitechNomads partnership</h2>
-            <p className="mt-4 text-text-secondary">
-              Friensys operates in partnership with{" "}
-              <a
-                href={site.partners.digitechnomads}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-accent-primary hover:text-accent-glow transition-colors"
-              >
-                DigitechNomads
-              </a>{" "}
-              for enterprise channel sales and implementations across larger school groups and education chains.
-              Enterprise-grade deployments, custom SLAs, and dedicated implementation support are available through this channel.
-            </p>
+      <section className="py-20">
+        <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+          <h2 className="mb-10 text-3xl font-bold text-text-primary sm:text-4xl">How we work</h2>
+          <div className="grid gap-10 md:grid-cols-3">
+            {beliefs.map(({ title, body }) => (
+              <div key={title}>
+                <h3 className="text-lg font-semibold text-text-primary">{title}</h3>
+                <p className="mt-2 leading-relaxed text-text-secondary">{body}</p>
+              </div>
+            ))}
           </div>
+        </div>
+      </section>
+
+      <section className="border-t border-border-subtle bg-bg-elevated py-20">
+        <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+          <h2 className="mb-12 text-3xl font-bold text-text-primary sm:text-4xl">Our journey</h2>
+          <ol className="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+            {timeline.map(({ year, event }) => (
+              <li key={year} className="border-t-2 border-accent-primary pt-4">
+                <p className="text-xl font-bold text-text-primary">{year}</p>
+                <p className="mt-2 text-sm leading-relaxed text-text-secondary">{event}</p>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-14 max-w-3xl border-t border-border-subtle pt-8 text-text-secondary">
+            For larger school groups and education chains, we work with{" "}
+            <a
+              href={site.partners.digitechnomads}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-accent-primary underline underline-offset-4"
+            >
+              DigitechNomads
+            </a>
+            , our partner for enterprise sales and implementation.
+          </p>
         </div>
       </section>
 

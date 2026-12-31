@@ -35,7 +35,6 @@ export function SiteFooter() {
             </p>
             <div className="flex flex-wrap gap-2">
               <Badge variant="dpdpa">DPDPA aligned</Badge>
-              <Badge variant="iso">ISO 27001 in progress</Badge>
               <Badge variant="aws">AWS Mumbai</Badge>
             </div>
           </div>

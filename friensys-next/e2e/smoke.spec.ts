@@ -7,7 +7,7 @@ const pages = [
   { path: "/ai", h1: /AI|school administrators/i },
   { path: "/pricing", h1: /pricing|plans/i },
   { path: "/customers", h1: /customers|schools/i },
-  { path: "/about", h1: /about|our story/i },
+  { path: "/about", h1: /build software for businesses/i },
   { path: "/contact", h1: /contact|get in touch/i },
   { path: "/security", h1: /security|data/i },
   { path: "/services", h1: /services|software/i },
