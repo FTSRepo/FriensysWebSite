@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 
+export const dynamic = "force-static";
+
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://friensys.com";
 
 export default function robots(): MetadataRoute.Robots {
@@ -8,10 +10,10 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/_next/"],
+        disallow: ["/api/"],
       },
       {
-        userAgent: ["GPTBot", "ClaudeBot", "PerplexityBot", "Googlebot-Extended"],
+        userAgent: ["GPTBot", "ClaudeBot", "PerplexityBot", "Google-Extended"],
         allow: "/",
       },
     ],

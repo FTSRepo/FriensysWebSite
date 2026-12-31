@@ -12,28 +12,29 @@ export function SiteFooter() {
     <footer className="border-t border-border-subtle bg-bg-elevated">
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8 py-16">
         {/* Brand row */}
-        <div className="flex flex-col lg:flex-row gap-12 mb-12">
+        <div className="flex flex-col xl:flex-row gap-12 mb-12">
           {/* Brand block */}
           <div className="flex-shrink-0 max-w-xs">
             <Link href="/" className="flex items-center gap-2.5 mb-3">
               <Image
-                src="/brand/friensys-logo.png"
+                src="/brand/friensys-mark.svg"
                 alt="Friensys"
                 width={28}
                 height={28}
+                style={{ width: 28, height: 28 }}
               />
-              <span className="font-semibold text-text-primary">Friensys</span>
+              <span className="text-lg font-bold text-text-primary tracking-tight">friensys</span>
             </Link>
             <p className="text-sm text-text-muted leading-relaxed mb-4">
               {site.tagline}
             </p>
             <p className="text-xs text-text-muted leading-relaxed mb-5">
-              Friensys is a school ERP platform serving 300+ schools across
-              India, built by Friensys Info Labs, Greater Noida, since 2017.
+              Friensys Info Labs builds custom software, workflow
+              automation and AI integrations, and runs its own products used by 100+
+              institutions. Building in Greater Noida since 2017.
             </p>
             <div className="flex flex-wrap gap-2">
               <Badge variant="dpdpa">DPDPA aligned</Badge>
-              <Badge variant="iso">ISO 27001 in progress</Badge>
               <Badge variant="aws">AWS Mumbai</Badge>
             </div>
           </div>
@@ -100,7 +101,8 @@ export function SiteFooter() {
                   </a>
                 </li>
                 <li className="text-xs text-text-muted leading-snug">
-                  {site.address.locality}, {site.address.region}
+                  {site.address.locality},{" "}
+                  {site.address.region} {site.address.postal}
                 </li>
               </ul>
             </div>

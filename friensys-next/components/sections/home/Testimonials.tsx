@@ -1,7 +1,6 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { BentoCard } from "@/components/ui/BentoCard";
 import { fadeUp, stagger } from "@/lib/motion";
@@ -28,12 +27,12 @@ export function Testimonials() {
   const testimonials = getTestimonials();
 
   return (
-    <section className="py-24 bg-bg-base">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <section className="py-24">
+      <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          label="Testimonials"
-          title="Principals who made the switch"
-          align="center"
+          label="Client voices"
+          title="What the people running on our software say"
+          align="left"
         />
 
         <motion.div
@@ -50,18 +49,9 @@ export function Testimonials() {
                 <blockquote className="mt-4 text-sm text-text-secondary leading-relaxed">
                   &ldquo;{t.quote}&rdquo;
                 </blockquote>
-                <div className="mt-6 flex items-center gap-3">
-                    <Image
-                    src={`/logos/${t.schoolLogo}`}
-                    alt={t.author}
-                    width={32}
-                    height={32}
-                    className="h-8 w-8 rounded-full object-contain grayscale"
-                  />
-                  <div>
-                    <p className="text-sm font-medium text-text-primary">{t.author}</p>
-                    <p className="text-xs text-text-muted">{t.city}</p>
-                  </div>
+                <div className="mt-6">
+                  <p className="text-sm font-medium text-text-primary">{t.author}</p>
+                  <p className="text-xs text-text-muted">{t.city}</p>
                 </div>
               </BentoCard>
             </motion.div>

@@ -7,6 +7,7 @@
   --color-bg-base: var(--bg-base);
   --color-bg-elevated: var(--bg-elevated);
   --color-bg-overlay: var(--bg-overlay);
+  --color-bg-dark: var(--bg-dark);
   --color-border-subtle: var(--border-subtle);
   --color-border-strong: var(--border-strong);
   --color-text-primary: var(--text-primary);
@@ -46,9 +47,19 @@ body {
   min-height: 100dvh;
 }
 
-@keyframes scroll {
+@keyframes marquee {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
+}
+
+.marquee { overflow: hidden; }
+.marquee-track { display: flex; width: max-content; animation: marquee 90s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee { overflow-x: auto; }
+  .marquee-track { animation: none; }
+  .marquee-track > [aria-hidden] { display: none; }
 }
 
 ::selection {
@@ -60,4 +71,9 @@ body {
   outline: 2px solid var(--accent-primary);
   outline-offset: 4px;
   border-radius: 4px;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
 }

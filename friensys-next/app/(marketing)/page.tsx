@@ -2,18 +2,23 @@ import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { HomeSchemas } from "@/components/seo/HomeSchemas";
 import { Hero } from "@/components/sections/home/Hero";
+import { WhoWeHelp } from "@/components/sections/home/WhoWeHelp";
+import { ServicesGrid } from "@/components/sections/home/ServicesGrid";
+import { HowWeWork } from "@/components/sections/home/HowWeWork";
+import { IndustriesGrid } from "@/components/sections/home/IndustriesGrid";
+import { ProductBento } from "@/components/sections/home/ProductBento";
+import { SolutionsTeaser } from "@/components/sections/home/SolutionsTeaser";
 import { TrustStrip } from "@/components/sections/home/TrustStrip";
 import { WhyFriensys } from "@/components/sections/home/WhyFriensys";
-import { ProductBento } from "@/components/sections/home/ProductBento";
-import { AITeaser } from "@/components/sections/home/AITeaser";
-import { StatsCounter } from "@/components/sections/home/StatsCounter";
 import { Testimonials } from "@/components/sections/home/Testimonials";
 import { CTASection } from "@/components/sections/shared/CTASection";
+import { AgenticShowcase } from "@/components/sections/home/AgenticShowcase";
+import { CaseStudies } from "@/components/sections/home/CaseStudies";
 
 export const metadata: Metadata = buildMetadata({
-  title: "School ERP & Management Software for Indian Schools",
+  title: "AI & Custom Software Development Company in India",
   description:
-    "Friensys School ERP unifies admissions, academics, fees, payroll, and AI-powered insights on one platform. Trusted by 500+ schools across India.",
+    "Custom software development, workflow automation and AI integration company in India. From first MVP to production. Book a free consultation.",
   path: "/",
 });
 
@@ -22,11 +27,16 @@ export default function HomePage() {
     <>
       <HomeSchemas />
       <Hero />
+      <WhoWeHelp />
+      <ServicesGrid />
+      <AgenticShowcase />
+      <HowWeWork />
+      <IndustriesGrid />
+      <ProductBento />
+      <SolutionsTeaser />
       <TrustStrip />
       <WhyFriensys />
-      <ProductBento />
-      <AITeaser />
-      <StatsCounter />
+      <CaseStudies />
       <Testimonials />
       <CTASection />
     </>

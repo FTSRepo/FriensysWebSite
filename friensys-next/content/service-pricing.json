@@ -1,0 +1,44 @@
+{
+  "services": [
+    {
+      "slug": "custom-software",
+      "name": "Custom software",
+      "icon": "Code2",
+      "summary": "A web app, mobile app or MVP built around your business.",
+      "model": "Fixed price for an agreed scope",
+      "startWith": "A written scope. Most MVPs we scope take 6 to 12 weeks.",
+      "drivers": ["Number of screens and user roles", "Web, Android and iOS versions", "Data to move from your current system"],
+      "href": "/services/custom-software"
+    },
+    {
+      "slug": "enterprise-solutions",
+      "name": "Enterprise solutions",
+      "icon": "Building2",
+      "summary": "ERP, CRM and operations systems, or modernising the ones you already run.",
+      "model": "Fixed price for a set scope, or a dedicated team",
+      "startWith": "An independent review of your current systems, with a prioritised fix list.",
+      "drivers": ["Departments, branches and users", "Systems to connect or replace", "Security, hosting and support needs"],
+      "href": "/services/modernisation-support"
+    },
+    {
+      "slug": "workflow-automation",
+      "name": "Workflow automation",
+      "icon": "Workflow",
+      "summary": "Orders, approvals, reminders and follow-ups that move without manual chasing.",
+      "model": "Fixed price for each workflow",
+      "startWith": "One workflow, with the result it should improve written down first.",
+      "drivers": ["Steps, approvals and exceptions", "Tools to connect, such as WhatsApp or Tally", "Message and transaction volume"],
+      "href": "/services/workflow-automation"
+    },
+    {
+      "slug": "ai-integration",
+      "name": "AI integration",
+      "icon": "Brain",
+      "summary": "AI agents, document reading and assistants added to the software you already use.",
+      "model": "Fixed-scope pilot, then a quote to scale",
+      "startWith": "An AI Opportunity Audit, or a 4 to 6 week pilot on your own data.",
+      "drivers": ["Quality and format of your data", "AI model usage, tracked per request", "Checks and human approvals needed"],
+      "href": "/services/ai-solutions"
+    }
+  ]
+}

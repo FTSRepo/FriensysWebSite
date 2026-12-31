@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
 import { getFaqs } from "@/lib/content";
+import { ServicePricing } from "@/components/sections/pricing/ServicePricing";
 import { PricingTiers } from "@/components/sections/pricing/PricingTiers";
 import { CTASection } from "@/components/sections/shared/CTASection";
 import { FAQSchema } from "@/components/seo/FAQSchema";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Pricing — School ERP",
+  title: "Pricing: Software, AI & School ERP",
   description:
-    "Friensys School ERP pricing depends on student count and modules selected. We share a tailored quote within 48 hours. Modular — pay for what you need.",
+    "How Friensys prices custom software, enterprise solutions, workflow automation and AI integration, plus School ERP plans. Price agreed before we build.",
   path: "/pricing",
 });
 
@@ -17,8 +18,9 @@ export default function PricingPage() {
   return (
     <>
       <FAQSchema faqs={faqs} />
+      <ServicePricing />
       <PricingTiers />
-      <section className="py-16 bg-bg-elevated">
+      <section className="py-16">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-bold text-text-primary mb-8 text-center">
             Frequently asked questions
@@ -34,9 +36,9 @@ export default function PricingPage() {
         </div>
       </section>
       <CTASection
-        title="Get your school's quote today."
-        subtitle="30-minute call. We'll understand your school, then share a tailored proposal within 48 hours."
-        primaryLabel="Book a pricing call"
+        title="Get a price for your project."
+        subtitle="Tell us the problem you want solved. We'll agree the scope, timeline and price with you before any code is written."
+        primaryLabel="Ask for a quote"
         primaryHref="/contact?intent=pricing"
       />
     </>

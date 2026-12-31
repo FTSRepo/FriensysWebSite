@@ -1,0 +1,35 @@
+{
+  "team": [
+    {
+      "name": "Vikram Kumar",
+      "role": "Co-founder & CTO",
+      "years": "20+ years",
+      "bio": "Vikram leads technology at Friensys. A fractional CTO and AI systems & SaaS architect with 20+ years in tech, he helps founders turn AI prototypes into production multi-tenant platforms and builds production AI agents and LLM pipelines. His enterprise work includes web applications for Microsoft India and Redington (Dubai).",
+      "skills": [
+        "Agentic AI & AI agents",
+        "LLM pipelines",
+        "AI systems & SaaS architecture",
+        "Multi-tenant platforms",
+        "Fractional CTO",
+        "Python / FastAPI",
+        ".NET",
+        "AWS / Azure"
+      ],
+      "linkedin": "https://www.linkedin.com/in/vikram-kumar-ai-ml/",
+      "photo": "/team/vikram-kumar.webp"
+    },
+    {
+      "name": "Nidhi Priya",
+      "role": "Co-founder, Digital Marketing & Operations",
+      "bio": "Nidhi leads digital marketing and operations at Friensys. She runs our brand, social media, SEO and campaigns, helps clients take their products to market, and keeps the team and engagements running smoothly from contract to delivery.",
+      "skills": [
+        "Digital marketing",
+        "SEO & social media",
+        "Brand & campaigns",
+        "Operations & HR"
+      ],
+      "photo": "/team/nidhi-priya.webp",
+      "linkedin": "https://www.linkedin.com/in/nidhi-priya-97b7892a4/"
+    }
+  ]
+}

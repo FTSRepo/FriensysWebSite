@@ -1,5 +1,6 @@
 "use client";
 import { useEffect } from "react";
+import { createPortal } from "react-dom";
 import Link from "next/link";
 import { X } from "lucide-react";
 import type { getNav } from "@/lib/content";
@@ -23,10 +24,11 @@ export function MobileNav({ open, onClose, nav }: MobileNavProps) {
 
   if (!open) return null;
 
-  return (
+  // Portal to <body>: the header's backdrop-filter would otherwise trap these fixed elements inside the 64px header box.
+  return createPortal(
     <>
       <div
-        className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm"
+        className="fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-sm"
         onClick={onClose}
         aria-hidden="true"
       />
@@ -77,11 +79,12 @@ export function MobileNav({ open, onClose, nav }: MobileNavProps) {
         </div>
 
         <div className="p-4 border-t border-border-subtle">
-          <AuroraButton href="/contact?intent=demo" className="w-full justify-center">
-            Book Demo
+          <AuroraButton href="/contact?intent=consultation" className="w-full justify-center">
+            Book a free consultation
           </AuroraButton>
         </div>
       </nav>
-    </>
+    </>,
+    document.body
   );
 }

@@ -67,7 +67,7 @@ function Header() {
           <div className="flex flex-wrap items-center justify-center sm:justify-start gap-4 text-center sm:text-left">
             <div className="flex items-center gap-2">
               <FaPhoneAlt />
-              <span>+91-9971673592</span>
+              <span>+91-9643314016</span>
             </div>
             <div className="flex items-center gap-2">
               <FaEnvelope />
@@ -76,7 +76,7 @@ function Header() {
             <div className="hidden md:flex items-center gap-2">
               <MdLocationOn />
               <span>
-                J-804, Sector -1 Techzone-IV, Greater Noida West, UP-201305,
+                Greater Noida West, UP-201305
               </span>
             </div>
           </div>
@@ -212,11 +212,6 @@ function Header() {
                           to: "/product/customerLoyalty",
                           label: "Customer Loyalty",
                           desc: "Boost retention with personalized reward programs and analytics.",
-                        },
-                        {
-                          to: "/product/marketplace",
-                          label: "Marketplace",
-                          desc: "A unified digital marketplace for educational tools and services.",
                         },
                         {
                           to: "/product/collegeErp",
@@ -398,7 +393,6 @@ function Header() {
                       to: "/product/customerLoyalty",
                       label: "Customer Loyalty",
                     },
-                    { to: "/product/marketplace", label: "Marketplace" },
                     {
                       to: "/product/collegeErp",
                       label: "Educational CRM ",

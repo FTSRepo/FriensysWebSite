@@ -1,0 +1,25 @@
+# Values come from friensys-next/.env (see .env.example).
+name: friensys-website
+
+services:
+  web:
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_EMAILJS_SERVICE_ID: ${NEXT_PUBLIC_EMAILJS_SERVICE_ID:-}
+        NEXT_PUBLIC_EMAILJS_PUBLIC_KEY: ${NEXT_PUBLIC_EMAILJS_PUBLIC_KEY:-}
+        NEXT_PUBLIC_EMAILJS_CONTACT_TEMPLATE_ID: ${NEXT_PUBLIC_EMAILJS_CONTACT_TEMPLATE_ID:-}
+        NEXT_PUBLIC_EMAILJS_DEMO_TEMPLATE_ID: ${NEXT_PUBLIC_EMAILJS_DEMO_TEMPLATE_ID:-}
+        NEXT_PUBLIC_EMAILJS_APPLY_TEMPLATE_ID: ${NEXT_PUBLIC_EMAILJS_APPLY_TEMPLATE_ID:-}
+        NEXT_PUBLIC_GA_ID: ${NEXT_PUBLIC_GA_ID:-}
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-https://friensys.com}
+    restart: unless-stopped
+    ports:
+      # Local only; put an HTTPS proxy in front to serve it publicly.
+      - "127.0.0.1:${WEB_PORT:-3010}:80"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/llms.txt"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 10s

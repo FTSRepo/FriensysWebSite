@@ -15,9 +15,9 @@ import {
 } from "lucide-react";
 
 export const metadata = buildMetadata({
-  title: "AI for School Administration — Friensys",
+  title: "Our AI Approach — Practical, Measured, Responsible",
   description:
-    "Friensys is building AI into the admin layer of school management — fee predictions, attendance anomalies, and intelligent reporting. Roadmap preview.",
+    "How Friensys builds AI: one measured pilot at a time, human review on what matters, your data stays yours. Plus the AI roadmap for each of our products.",
   path: "/ai",
 });
 
@@ -29,12 +29,14 @@ const features = [
   },
   {
     icon: Bell,
-    title: "Smart Attendance Alerts",
+    live: true,
+    title: "AI-Enabled Attendance",
     body: "Detect anomalous absence streaks and flag students at risk — before they cross the threshold that triggers board notifications.",
   },
   {
     icon: FileText,
-    title: "AI Report Card Narratives",
+    live: true,
+    title: "AI Grade Card Generation",
     body: "Auto-draft personalised performance summaries from grade data. Teachers review and sign off — no blank page.",
   },
   {
@@ -62,6 +64,21 @@ const features = [
     title: "Finance Anomaly Detection",
     body: "Flag unusual patterns in concession grants, discount clusters, and late-fee waivers before the audit cycle.",
   },
+];
+
+const principles = [
+  { title: "One problem, one pilot", body: "Fixed scope, measured against a real KPI. We scale only after you see the result." },
+  { title: "A human approves what matters", body: "Anything sent to customers, or that affects money or admissions, is reviewed by a person." },
+  { title: "Your data stays yours", body: "Demos use test or consented data. Student and personal data is handled under India's DPDP Act." },
+  { title: "Cost tracked from day one", body: "We measure LLM cost per transaction in every pilot, so the feature stays profitable to run." },
+  { title: "We call it AI only if it is", body: "Rule-based logic is labelled as automation. We publish only measured results." },
+];
+
+const productAi = [
+  { product: "School ERP + Mobile App", today: "Admissions, fees, exams, homework and parent communication — with AI-enabled attendance and AI grade-card generation live.", next: "Fee-default early warning; parent query assistant." },
+  { product: "Education CRM", today: "Admission leads from JustDial, Sulekha, Shiksha, CollegeDunia and your website.", next: "ML lead scoring; AI counsellor follow-up drafts." },
+  { product: "Escalation System", today: "Multi-level ticket routing with SLA tracking.", next: "AI ticket classification, priority prediction, suggested replies." },
+  { product: "Customer Loyalty", today: "Points, tiers, coupons and campaigns with analytics.", next: "Churn prediction; personalised offers from purchase behaviour." },
 ];
 
 const faqs = [
@@ -98,40 +115,102 @@ export default function AIPage() {
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-accent-primary/30 bg-accent-primary/10 px-4 py-1.5 text-sm font-medium text-accent-primary">
             <Brain className="h-4 w-4" />
-            Roadmap preview
+            Our AI approach
           </div>
           <h1 className="mb-6 text-4xl font-bold text-text-primary md:text-6xl">
-            AI that works for{" "}
-            <span className="bg-gradient-to-r from-accent-primary to-accent-cyan bg-clip-text text-transparent">
-              school administrators
-            </span>
+            AI that works inside your business
           </h1>
           <p className="mx-auto mb-8 max-w-2xl text-lg text-text-secondary">
-            Not student-facing AI. Not chatbots. Operational intelligence built into the admin
-            layer — surfacing insights your team needs before they know to ask.
+            Non-technical buyers don&apos;t buy &ldquo;LLMs&rdquo;. They buy more admissions, fewer
+            late fees, faster procurement and fewer failed batches. We add AI to the software you
+            already depend on — one measured pilot at a time.
           </p>
-          <AuroraButton href="/contact?intent=ai-early-access">
-            Join the early-access list
-          </AuroraButton>
+          <div className="flex flex-col justify-center gap-3 sm:flex-row">
+            <AuroraButton href="/contact?intent=consultation">
+              Book an AI Opportunity Audit
+            </AuroraButton>
+            <AuroraButton href="/services/ai-solutions" variant="outline">
+              AI &amp; ML services
+            </AuroraButton>
+          </div>
         </div>
       </section>
 
-      <section className="bg-bg-elevated py-20">
+      <section className="border-y border-border-subtle bg-bg-elevated py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="mb-3 text-center text-xs font-semibold uppercase tracking-widest text-accent-primary">
-            Roadmap
+            Responsible AI
           </p>
           <h2 className="mb-12 text-center text-3xl font-bold text-text-primary">
-            Eight capabilities in development
+            Five rules every AI project follows
+          </h2>
+          <ol className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {principles.map((p, i) => (
+              <li key={p.title} className="rounded-[var(--radius-lg)] border border-border-subtle bg-bg-base p-6">
+                <span className="text-sm font-semibold text-accent-primary">0{i + 1}</span>
+                <h3 className="mt-1 font-semibold text-text-primary">{p.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-text-secondary">{p.body}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section className="py-20">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-accent-primary">
+            AI in our products
+          </p>
+          <h2 className="text-3xl font-bold text-text-primary">What each product gets next</h2>
+          <p className="mt-3 max-w-2xl text-text-secondary">
+            Upgrades on our roadmap, built on the data our products already handle. We label a
+            feature as live only when it runs in a real build.
+          </p>
+          <div className="mt-10 overflow-x-auto rounded-[var(--radius-lg)] border border-border-subtle bg-bg-elevated">
+            <table className="w-full min-w-[640px] text-left text-sm">
+              <thead className="border-b border-border-subtle bg-bg-overlay text-text-primary">
+                <tr>
+                  <th scope="col" className="px-5 py-3 font-semibold">Product</th>
+                  <th scope="col" className="px-5 py-3 font-semibold">What it does today</th>
+                  <th scope="col" className="px-5 py-3 font-semibold">On our AI roadmap</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-border-subtle">
+                {productAi.map((r) => (
+                  <tr key={r.product}>
+                    <th scope="row" className="px-5 py-4 font-semibold text-text-primary">{r.product}</th>
+                    <td className="px-5 py-4 text-text-secondary">{r.today}</td>
+                    <td className="px-5 py-4 text-text-secondary">{r.next}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-border-subtle bg-bg-elevated py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <p className="mb-3 text-center text-xs font-semibold uppercase tracking-widest text-accent-primary">
+            For schools
+          </p>
+          <h2 className="mb-12 text-center text-3xl font-bold text-text-primary">
+            Admin-AI in School ERP: live today and coming next
           </h2>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {features.map(({ icon: Icon, title, body }) => (
+            {features.map((f) => { const { icon: Icon, title, body } = f; return (
               <div
                 key={title}
                 className="relative rounded-[var(--radius-lg)] border border-border-subtle bg-bg-elevated p-6"
               >
-                <span className="absolute right-4 top-4 rounded-full bg-bg-overlay px-2 py-0.5 text-[10px] font-medium text-text-muted">
-                  Coming soon
+                <span
+                  className={
+                    "live" in f && f.live
+                      ? "absolute right-4 top-4 rounded-full bg-accent-lime/10 px-2 py-0.5 text-[10px] font-semibold text-accent-lime"
+                      : "absolute right-4 top-4 rounded-full bg-bg-overlay px-2 py-0.5 text-[10px] font-medium text-text-muted"
+                  }
+                >
+                  {"live" in f && f.live ? "Live" : "Coming soon"}
                 </span>
                 <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-[var(--radius-sm)] bg-bg-overlay text-accent-primary">
                   <Icon className="h-5 w-5" />
@@ -139,7 +218,7 @@ export default function AIPage() {
                 <h3 className="mb-2 font-semibold text-text-primary">{title}</h3>
                 <p className="text-sm leading-relaxed text-text-secondary">{body}</p>
               </div>
-            ))}
+            ); })}
           </div>
         </div>
       </section>
@@ -159,12 +238,9 @@ export default function AIPage() {
       </section>
 
       <CTASection
-        title="Get notified when AI features ship"
-        subtitle="Schools on our early-access list get first access and input on feature priorities."
-        primaryLabel="Join early access"
-        primaryHref="/contact?intent=ai-early-access"
-        secondaryLabel="View the ERP today"
-        secondaryHref="/school-erp"
+        title="Not sure where AI fits yet?"
+        subtitle="The AI Opportunity Audit names your top three use cases, their expected impact, cost and the data each needs — in writing."
+        primaryLabel="Book an AI Opportunity Audit"
       />
     </>
   );

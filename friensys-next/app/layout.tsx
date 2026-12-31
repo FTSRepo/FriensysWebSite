@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Inter } from "next/font/google";
 import Script from "next/script";
-import { ThemeProvider } from "@/components/layout/ThemeProvider";
 import { Analytics } from "@/components/layout/Analytics";
 import { site } from "@/lib/site";
 import { GA_ID } from "@/lib/analytics";
@@ -33,10 +32,6 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: { card: "summary_large_image" },
-  icons: {
-    icon: "/brand/favicon.ico",
-    apple: "/brand/apple-touch-icon.png",
-  },
 };
 
 export default function RootLayout({
@@ -45,14 +40,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en-IN" suppressHydrationWarning>
+    <html lang="en-IN">
       <body
         className={`${geist.variable} ${geistMono.variable} ${inter.variable} antialiased`}
       >
-        <ThemeProvider>
-          {children}
-          <Analytics />
-        </ThemeProvider>
+        {children}
+        <Analytics />
         {GA_ID && (
           <>
             <Script

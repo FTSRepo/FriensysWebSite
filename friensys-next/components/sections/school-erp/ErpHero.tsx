@@ -15,12 +15,12 @@ export function ErpHero() {
               <span className="text-accent-primary">cash flow.</span>
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-text-secondary">
-              40+ modules. 300+ schools live. CBSE, ICSE, and State Board.
+              40+ modules. 100+ schools live. CBSE, ICSE, and State Board.
               From admission to graduation — fees, attendance, report cards,
               parent communication, transport, library, and HR under one roof.
             </p>
             <div className="mt-4 flex flex-wrap gap-4">
-              <TerminalStat value="> 300" label="schools" />
+              <TerminalStat value="> 100" label="schools" />
               <TerminalStat value="> 40" label="modules" />
               <TerminalStat value="> 8 years" label="in production" />
             </div>
@@ -28,13 +28,13 @@ export function ErpHero() {
               <AuroraButton href="/contact?intent=school-erp" size="lg">
                 Book a demo
               </AuroraButton>
-              <AuroraButton href="/pricing" variant="outline" size="lg">
+              <AuroraButton href="/pricing#school-erp" variant="outline" size="lg">
                 See pricing
               </AuroraButton>
             </div>
           </div>
           <BrowserFrame
-            src="/screenshots/school-erp.png"
+            src="/screenshots/school-erp.webp"
             alt="Friensys School ERP dashboard showing fee collection overview"
           />
         </div>

@@ -6,12 +6,12 @@ import { Badge } from "@/components/ui/Badge";
 import { CTASection } from "@/components/sections/shared/CTASection";
 import { FAQSchema } from "@/components/seo/FAQSchema";
 import { getFaqs } from "@/lib/content";
-import { Shield, Server, Lock, Eye, Clock, FileText } from "lucide-react";
+import { Server, Lock, Eye, Clock, FileText } from "lucide-react";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Security & Compliance — DPDPA, AWS Mumbai, ISO 27001",
+  title: "Security & Compliance — DPDPA, AWS Mumbai",
   description:
-    "Your school's data hosted in India on AWS Mumbai. AES-256 encryption, TLS 1.2+, DPDPA-aligned, daily backups, audit logs. ISO 27001 certification in progress.",
+    "Your school's data hosted in India on AWS Mumbai. AES-256 encryption, TLS 1.2+, DPDPA-aligned, daily backups, audit logs.",
   path: "/security",
 });
 
@@ -46,12 +46,6 @@ const controls = [
     body: "Aligned with India's Digital Personal Data Protection Act, 2023. Data Processing Agreements available on request. Consent management for parent data.",
     badge: "dpdpa" as const,
   },
-  {
-    icon: Shield,
-    title: "ISO 27001 — in progress",
-    body: "We are pursuing ISO 27001 certification. Our controls are structured around ISMS principles. Expected: 2026.",
-    badge: "iso" as const,
-  },
 ];
 
 export default function SecurityPage() {
@@ -62,6 +56,7 @@ export default function SecurityPage() {
       <section className="py-24 sm:py-32">
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <SectionHeading
+            as="h1"
             label="Security"
             title="Your school's data. Hosted in India. Compliant by design."
             subtitle="We treat student data with the same care a principal would — locked down, audited, and never shared without consent."
@@ -76,7 +71,7 @@ export default function SecurityPage() {
                   </div>
                   {badge && (
                     <Badge variant={badge}>
-                      {badge === "iso" ? "In progress" : badge.toUpperCase()}
+                      {badge.toUpperCase()}
                     </Badge>
                   )}
                 </div>
