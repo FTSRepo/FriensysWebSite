@@ -104,7 +104,7 @@ pnpm dev              # Development server
 pnpm build            # Production build
 pnpm start            # Start production server
 pnpm typecheck        # TypeScript typecheck
-pnpm lint             # Next.js lint
+pnpm lint             # ESLint
 pnpm test             # Vitest unit tests
 pnpm test:watch       # Vitest in watch mode
 pnpm test:coverage    # Vitest with coverage report
