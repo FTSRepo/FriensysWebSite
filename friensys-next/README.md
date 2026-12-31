@@ -113,6 +113,16 @@ pnpm test:e2e:ui      # Playwright interactive UI
 pnpm format           # Prettier format
 ```
 
+## Run with Docker
+
+```bash
+cp .env.example .env          # fill in the EmailJS keys and GA4 ID
+docker compose up -d --build  # http://localhost:3010 (set WEB_PORT to change)
+docker compose logs -f web
+```
+
+`NEXT_PUBLIC_` values are built into the pages, so run the `up` command again after changing `.env`. The port is only open on this machine; put an HTTPS proxy in front of it to serve the site publicly.
+
 ## Content
 
 Blog posts live in `content/posts/*.mdx`. Legal documents in `content/legal/*.mdx`. JSON content (products, schools, modules, case studies) in `content/*.json`. All JSON content is validated at build time via Zod schemas in `lib/content.ts`.
