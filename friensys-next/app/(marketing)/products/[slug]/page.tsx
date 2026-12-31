@@ -82,7 +82,7 @@ export default async function ProductPage({ params }: Props) {
             <div className="relative aspect-video overflow-hidden rounded-[var(--radius-lg)] border border-border-subtle bg-bg-elevated">
               <Image
                 src={product.hero}
-                alt={`${product.name} screenshot`}
+                alt={`${product.name} preview`}
                 fill
                 className="object-cover object-top"
               />
