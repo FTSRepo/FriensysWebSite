@@ -5,7 +5,6 @@ import { buildMetadata } from "@/lib/seo";
 import { DetailPage } from "@/components/sections/detail/DetailPage";
 import { AgenticShowcase } from "@/components/sections/home/AgenticShowcase";
 import { SolutionsTeaser } from "@/components/sections/home/SolutionsTeaser";
-import { Leadership } from "@/components/sections/home/Leadership";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { buildServiceSchema } from "@/lib/schema";
 
@@ -49,7 +48,6 @@ export default async function ServicePage({ params }: Props) {
             <SolutionsTeaser />
           ) : undefined
         }
-        experts={<Leadership title="Who leads this work" />}
       />
     </>
   );

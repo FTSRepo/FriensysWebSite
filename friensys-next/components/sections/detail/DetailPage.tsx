@@ -25,11 +25,9 @@ interface DetailPageProps {
   extra?: React.ReactNode;
   /** Industry slug whose case studies to show. */
   caseIndustry?: string;
-  /** Named experts block (E-E-A-T), rendered before the FAQ. */
-  experts?: React.ReactNode;
 }
 
-export function DetailPage({ page, section, extra, caseIndustry, experts }: DetailPageProps) {
+export function DetailPage({ page, section, extra, caseIndustry }: DetailPageProps) {
   const products = page.relatedProducts
     .map((slug) => getProduct(slug))
     .filter((p): p is NonNullable<typeof p> => Boolean(p));
@@ -217,8 +215,6 @@ export function DetailPage({ page, section, extra, caseIndustry, experts }: Deta
           </div>
         </section>
       )}
-
-      {experts}
 
       {/* FAQ */}
       <section className="py-20">
