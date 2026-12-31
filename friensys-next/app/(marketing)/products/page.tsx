@@ -9,7 +9,7 @@ import { buildBreadcrumbSchema } from "@/lib/schema";
 export const metadata = buildMetadata({
   title: "Products — Ready-to-Deploy Platforms",
   description:
-    "Platforms Friensys built and runs in production: School ERP, Education CRM, Customer Loyalty and Escalation.",
+    "Platforms built and run by Friensys: School ERP, WhatsApp messaging, Education CRM, Customer Loyalty and Escalation Management.",
   path: "/products",
 });
 
@@ -32,8 +32,8 @@ export default function ProductsPage() {
               Our products
             </h1>
             <p className="mx-auto max-w-2xl text-lg text-text-secondary">
-              Ready-to-deploy platforms used by real institutions and businesses. Start with proven
-              software, then extend it with custom features and AI.
+              Ready-to-deploy platforms for institutions and businesses. Start with software that
+              already works, then extend it with custom features and AI.
             </p>
           </div>
 

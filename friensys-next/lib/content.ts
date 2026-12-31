@@ -26,6 +26,8 @@ const productSchema = z.object({
   seoDescription: z.string().optional(),
   hero: z.string(),
   icon: z.string(),
+  /** Shows a "New" badge on the product card. */
+  isNew: z.boolean().optional(),
   features: z.array(z.string()),
   primaryCta: z.object({ label: z.string(), href: z.string() }),
 });

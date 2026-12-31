@@ -27,6 +27,7 @@
     {
       "label": "Our Platforms",
       "items": [
+        { "label": "Friensys Messaging", "href": "/products/messaging", "description": "New: WhatsApp campaigns and ERP updates" },
         { "label": "School ERP", "href": "/school-erp", "description": "Admissions to graduation for K-12" },
         { "label": "Education CRM", "href": "/products/education-crm", "description": "Admission lead capture and follow-up" },
         { "label": "School App", "href": "/products/school-app", "description": "Parent, student and teacher mobile app" },
@@ -61,6 +62,7 @@
       { "label": "Finance, Logistics & Mfg", "href": "/industries/finance-logistics-manufacturing" }
     ],
     "Our Platforms": [
+      { "label": "Friensys Messaging", "href": "/products/messaging" },
       { "label": "School ERP", "href": "/school-erp" },
       { "label": "Education CRM", "href": "/products/education-crm" },
       { "label": "Customer Loyalty", "href": "/products/customer-loyalty" },

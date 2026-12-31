@@ -34,6 +34,7 @@ const INTENT_FROM_URL: Record<string, FormData["intent"]> = {
   "pricing-enterprise-solutions": "pricing",
   "pricing-workflow-automation": "pricing",
   "pricing-ai-integration": "pricing",
+  messaging: "demo",
   "whatsapp-order-automation": "demo",
   "lending-crm-operations": "demo",
   "instagram-whatsapp-replies": "demo",

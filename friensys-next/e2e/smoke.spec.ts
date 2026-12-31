@@ -18,6 +18,7 @@ const pages = [
   { path: "/careers", h1: /build AI agents/i },
   { path: "/legal/privacy-policy", h1: /privacy/i },
   { path: "/legal/terms-of-service", h1: /terms/i },
+  { path: "/products/messaging", h1: /every message, from sent to read/i },
   { path: "/solutions", h1: /CRM, AI and workflow/i },
   { path: "/solutions/whatsapp-order-automation", h1: /WhatsApp Order Desk/i },
   { path: "/solutions/lending-crm-operations", h1: /Lending CRM/i },

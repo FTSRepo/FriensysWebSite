@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import Link from "next/link";
 import { Gift, GraduationCap, LifeBuoy, Users } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -57,6 +58,37 @@ export function ProductBento() {
           viewport={{ once: true, margin: "-80px" }}
           className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"
         >
+          <motion.div variants={fadeUp} className="sm:col-span-2 lg:col-span-4">
+            <Link
+              href="/products/messaging"
+              className="group grid overflow-hidden rounded-[var(--radius-xl)] bg-gradient-to-br from-[#4646E0] to-[#26269A] text-white lg:grid-cols-2"
+            >
+              <div className="p-8 sm:p-10">
+                <div className="flex items-center gap-3">
+                  <Image src="/messaging/icon.svg" alt="" width={40} height={40} className="rounded-[10px] ring-1 ring-white/40" />
+                  <span className="font-semibold">Friensys Messaging</span>
+                  <span className="rounded-full bg-[#5EEAD4] px-2.5 py-0.5 text-xs font-semibold text-[#0F172A]">New</span>
+                </div>
+                <h3 className="mt-6 text-2xl font-bold sm:text-3xl">Every message, from sent to read.</h3>
+                <p className="mt-3 max-w-md leading-relaxed text-indigo-100">
+                  Send WhatsApp campaigns and updates from a portal or your ERP, and see what
+                  happened to each one.
+                </p>
+                <span className="mt-6 inline-block font-medium text-[#5EEAD4] group-hover:underline">
+                  See how it works →
+                </span>
+              </div>
+              <div className="relative hidden lg:block">
+                <Image
+                  src="/messaging/analytics.webp"
+                  alt="Friensys Messaging analytics page with messages by day, sample data"
+                  width={1600}
+                  height={1000}
+                  className="absolute left-4 top-10 w-[720px] max-w-none rounded-tl-[var(--radius-lg)] shadow-2xl"
+                />
+              </div>
+            </Link>
+          </motion.div>
           {featured.map((p) => (
             <motion.div key={p.slug} variants={fadeUp}>
               <Link href={`/products/${p.slug}`} className="group block h-full">

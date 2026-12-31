@@ -1,4 +1,30 @@
 {
+  "messaging": [
+    {
+      "q": "Do I need my own WhatsApp Business number?",
+      "a": "Yes. Messages go out from your business's own number through Meta's WhatsApp Business Platform. We help you connect it."
+    },
+    {
+      "q": "Can I use it without an ERP or a developer?",
+      "a": "Yes. You can create templates, send to a CSV list, follow delivery and read replies in the web portal. The API is optional."
+    },
+    {
+      "q": "Can I send any text I like?",
+      "a": "Campaigns and updates use templates that Meta has approved. You write them in the portal, and names, amounts and dates are filled in for each recipient."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "It depends on your volume and whether you want us to connect your software, so ask us for a quote. Meta sets its own charges for WhatsApp messages, and the portal shows their approximate amount."
+    },
+    {
+      "q": "What happens when someone does not want messages?",
+      "a": "When a person replies STOP, their number goes on your opt-out list and further sends to it are blocked. START removes it again. You should still only message people who agreed to hear from you."
+    },
+    {
+      "q": "Can I reply to customers from the inbox?",
+      "a": "Not yet. The inbox shows the messages you receive. Your own software can also receive them through webhooks."
+    }
+  ],
   "home": [
     {
       "q": "What is Friensys School ERP?",

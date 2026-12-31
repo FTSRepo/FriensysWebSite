@@ -93,7 +93,7 @@ export function buildWebSiteSchema() {
 const abs = (path?: string) => (path && path.startsWith("/") ? `${site.url}${path}` : path);
 
 /** No public price, so no Offer: an Offer without a price is a Search Console error. */
-export function buildProductSchema(args: { name: string; description: string; url: string; image?: string }) {
+export function buildProductSchema(args: { name: string; description: string; url: string; image?: string; operatingSystem?: string }) {
   return {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -102,7 +102,7 @@ export function buildProductSchema(args: { name: string; description: string; ur
     url: `${site.url}${args.url}`,
     image: abs(args.image),
     applicationCategory: "BusinessApplication",
-    operatingSystem: "Web, Android, iOS",
+    operatingSystem: args.operatingSystem ?? "Web, Android, iOS",
     publisher: { "@type": "Organization", name: site.legalName, url: site.url },
   };
 }

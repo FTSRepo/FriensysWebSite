@@ -1,6 +1,29 @@
 {
   "products": [
     {
+      "slug": "messaging",
+      "name": "Friensys Messaging",
+      "isNew": true,
+      "tagline": "Every message, from sent to read.",
+      "summary": "Send WhatsApp campaigns, reminders and order updates from a web portal or your own ERP, and see which messages were delivered, read or failed.",
+      "seoTitle": "WhatsApp Campaign & Business Messaging Software",
+      "seoDescription": "Send WhatsApp campaigns and ERP updates, track every message from sent to read, manage templates and opt-outs, and see Meta's approximate cost per day.",
+      "hero": "/messaging/analytics.webp",
+      "icon": "MessageSquare",
+      "features": [
+        "WhatsApp campaigns",
+        "Delivery and read tracking",
+        "API for ERP and CRM",
+        "Template management",
+        "Reply inbox and opt-outs",
+        "Cost analytics"
+      ],
+      "primaryCta": {
+        "label": "Book a demo",
+        "href": "/contact?intent=messaging"
+      }
+    },
+    {
       "slug": "school-erp",
       "name": "School ERP",
       "tagline": "School operations on autopilot.",

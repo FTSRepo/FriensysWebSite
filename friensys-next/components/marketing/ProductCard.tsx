@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { DynIcon } from "@/components/ui/DynIcon";
+import { Badge } from "@/components/ui/Badge";
 import type { Product } from "@/lib/content";
 
 export function ProductCard({ product }: { product: Product }) {
@@ -8,8 +9,11 @@ export function ProductCard({ product }: { product: Product }) {
       href={`/products/${product.slug}`}
       className="group block rounded-[var(--radius-lg)] border border-border-subtle bg-bg-elevated p-6 transition-colors hover:border-border-strong"
     >
-      <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-[var(--radius-sm)] bg-bg-overlay text-accent-primary">
-        <DynIcon name={product.icon} className="h-6 w-6" />
+      <div className="mb-4 flex items-start justify-between gap-3">
+        <div className="flex h-12 w-12 items-center justify-center rounded-[var(--radius-sm)] bg-bg-overlay text-accent-primary">
+          <DynIcon name={product.icon} className="h-6 w-6" />
+        </div>
+        {product.isNew && <Badge variant="new">New</Badge>}
       </div>
       <h3 className="mb-1 font-semibold text-text-primary transition-colors group-hover:text-accent-primary">
         {product.name}

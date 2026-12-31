@@ -15,7 +15,8 @@ type Props = { params: Promise<{ slug: string }> };
 const SCHOOL_PRODUCTS = new Set(["school-erp", "ai-suite", "fees-management", "college-erp", "school-app", "education-crm"]);
 
 export function generateStaticParams() {
-  return getProducts().map((p) => ({ slug: p.slug }));
+  // messaging has its own page in ../messaging
+  return getProducts().filter((p) => p.slug !== "messaging").map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
