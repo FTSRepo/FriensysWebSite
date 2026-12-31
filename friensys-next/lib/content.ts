@@ -11,6 +11,8 @@ import servicesJson from "@/content/services.json";
 import industriesJson from "@/content/industries.json";
 import teamJson from "@/content/team.json";
 import engagementsJson from "@/content/engagements.json";
+import solutionsJson from "@/content/solutions.json";
+import servicePricingJson from "@/content/service-pricing.json";
 import { z } from "zod";
 
 const productSchema = z.object({
@@ -132,6 +134,33 @@ const engagementSchema = z.object({
   icon: z.string(),
 });
 
+const solutionAreaSchema = z.enum(["CRM", "AI", "Workflow"]);
+const titledTextSchema = z.object({ title: z.string(), body: z.string() });
+
+const pillarSchema = titledTextSchema.extend({
+  area: solutionAreaSchema,
+  icon: z.string(),
+  points: z.array(z.string()),
+});
+
+/** Applications that are built but not yet live with customers; live ones belong in products.json. */
+const solutionSchema = z.object({
+  slug: z.string(),
+  name: z.string(),
+  tagline: z.string(),
+  summary: z.string(),
+  sector: z.string(),
+  icon: z.string(),
+  areas: z.array(solutionAreaSchema),
+  status: z.object({ label: z.string(), detail: z.string() }),
+  problem: z.string(),
+  steps: z.array(titledTextSchema),
+  capabilities: z.array(z.object({ area: solutionAreaSchema, points: z.array(z.string()) })),
+  safeguards: z.array(titledTextSchema),
+  stack: z.array(z.string()),
+  faqs: z.array(faqSchema),
+});
+
 const products = z.object({ products: z.array(productSchema) }).parse(productsJson).products;
 const schools = z.object({ schools: z.array(schoolSchema) }).parse(schoolsJson).schools;
 const testimonials = z
@@ -147,10 +176,12 @@ const aiFeatures = z
   .parse(aiFeaturesJson);
 const modules = z.object({ groups: z.array(moduleGroupSchema) }).parse(modulesJson).groups;
 const caseStudyData = z
-  .object({ studies: z.array(caseStudySchema), featured: z.array(featuredCaseSchema) })
+  .object({ studies: z.array(caseStudySchema), featured: z.array(featuredCaseSchema), builds: z.array(featuredCaseSchema) })
   .parse(caseStudiesJson);
 const caseStudies = caseStudyData.studies;
 const featuredCases = caseStudyData.featured;
+/** Our own applications before launch; each slug matches a solution, which holds its status. */
+const buildStories = caseStudyData.builds;
 const faqs = z.record(z.string(), z.array(faqSchema)).parse(faqsJson);
 const services = z.object({ services: z.array(detailPageSchema) }).parse(servicesJson).services;
 const industries = z
@@ -160,6 +191,44 @@ const team = z.object({ team: z.array(teamMemberSchema) }).parse(teamJson).team;
 const engagements = z
   .object({ engagements: z.array(engagementSchema) })
   .parse(engagementsJson).engagements;
+
+const servicePricing = z
+  .object({
+    services: z.array(
+      z.object({
+        slug: z.string(),
+        name: z.string(),
+        icon: z.string(),
+        summary: z.string(),
+        /** Optional amount, e.g. "₹2,00,000"; the page shows "From …" when set. */
+        startingPrice: z.string().optional(),
+        model: z.string(),
+        startWith: z.string(),
+        drivers: z.array(z.string()),
+        href: z.string(),
+      })
+    ),
+  })
+  .parse(servicePricingJson).services;
+
+export function getServicePricing() {
+  return servicePricing;
+}
+
+const solutionsContent = z
+  .object({ pillars: z.array(pillarSchema), solutions: z.array(solutionSchema) })
+  .parse(solutionsJson);
+
+export function getSolutions() {
+  return solutionsContent.solutions;
+}
+export function getSolution(slug: string) {
+  return solutionsContent.solutions.find((s) => s.slug === slug);
+}
+export function getSolutionPillars() {
+  return solutionsContent.pillars;
+}
+export type Solution = (typeof solutionsContent.solutions)[number];
 
 export function getProducts() {
   return products;
@@ -219,6 +288,9 @@ export function getFeaturedCases(industry?: string) {
 }
 export function getFeaturedCase(slug: string) {
   return featuredCases.find((c) => c.slug === slug);
+}
+export function getBuildStories() {
+  return buildStories;
 }
 
 export type FeaturedCase = (typeof featuredCases)[number];

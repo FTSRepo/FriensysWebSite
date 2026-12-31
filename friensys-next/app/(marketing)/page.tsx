@@ -7,6 +7,7 @@ import { ServicesGrid } from "@/components/sections/home/ServicesGrid";
 import { HowWeWork } from "@/components/sections/home/HowWeWork";
 import { IndustriesGrid } from "@/components/sections/home/IndustriesGrid";
 import { ProductBento } from "@/components/sections/home/ProductBento";
+import { SolutionsTeaser } from "@/components/sections/home/SolutionsTeaser";
 import { TrustStrip } from "@/components/sections/home/TrustStrip";
 import { WhyFriensys } from "@/components/sections/home/WhyFriensys";
 import { Leadership } from "@/components/sections/home/Leadership";
@@ -18,7 +19,7 @@ import { CaseStudies } from "@/components/sections/home/CaseStudies";
 export const metadata: Metadata = buildMetadata({
   title: "AI & Custom Software Development Company in India",
   description:
-    "Agentic AI, generative AI and custom software development company in India. We build AI agents and MVPs that run in production. Book a free consultation.",
+    "Custom software development, workflow automation and AI integration company in India. From first MVP to production. Book a free consultation.",
   path: "/",
 });
 
@@ -33,6 +34,7 @@ export default function HomePage() {
       <HowWeWork />
       <IndustriesGrid />
       <ProductBento />
+      <SolutionsTeaser />
       <TrustStrip />
       <WhyFriensys />
       <CaseStudies />

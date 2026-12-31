@@ -91,11 +91,7 @@ describe("getFaqs", () => {
   });
 
   it("returns array for known key", () => {
-    const keys = Object.keys(
-      (getFaqs as unknown as { _data?: Record<string, unknown[]> })._data ?? {}
-    );
-    // Just verify the function doesn't throw for any call
-    expect(Array.isArray(getFaqs("pricing"))).toBe(true);
+    expect(getFaqs("pricing").length).toBeGreaterThan(0);
   });
 });
 
@@ -119,11 +115,12 @@ import {
 import { readFileSync } from "node:fs";
 
 describe("repositioning content", () => {
-  it("has the five service lines, agentic AI first", () => {
+  it("has the six service lines, core offers first", () => {
     expect(getServices().map((s) => s.slug)).toEqual([
-      "agentic-ai",
-      "ai-solutions",
       "custom-software",
+      "workflow-automation",
+      "ai-solutions",
+      "agentic-ai",
       "modernisation-support",
       "consulting",
     ]);
@@ -166,8 +163,8 @@ describe("repositioning content", () => {
     expect(getEngagements().map((e) => e.name)).toContain("AI Opportunity Audit");
   });
 
-  it("OD-SAS describes the real manufacturing product", () => {
-    expect(getProduct("odsas")?.summary.toLowerCase()).toContain("test");
+  it("retired products stay removed", () => {
+    expect(getProduct("odsas")).toBeUndefined();
     expect(getProduct("marketplace")).toBeUndefined();
   });
 
@@ -201,5 +198,36 @@ describe("featured case studies", () => {
 
   it("lists both co-founders", () => {
     expect(getTeam().map((m) => m.name)).toEqual(["Vikram Kumar", "Nidhi Priya"]);
+  });
+});
+
+import { getSolutions, getSolution, getSolutionPillars, getBuildStories } from "@/lib/content";
+
+describe("new applications", () => {
+  it("has unique slugs that resolve", () => {
+    const slugs = getSolutions().map((s) => s.slug);
+    expect(new Set(slugs).size).toBe(slugs.length);
+    for (const slug of slugs) expect(getSolution(slug)?.slug).toBe(slug);
+    expect(getSolution("__no__")).toBeUndefined();
+  });
+
+  it("lists capabilities for exactly the areas each application claims", () => {
+    for (const s of getSolutions()) {
+      expect(s.capabilities.map((c) => c.area)).toEqual(s.areas);
+      expect(s.status.detail).toBeTruthy();
+    }
+  });
+
+  it("shows a launch status for every build story", () => {
+    for (const c of getBuildStories()) {
+      expect(getSolution(c.slug)?.status.label, c.slug).toBeTruthy();
+      expect(c.stats).toBeUndefined();
+    }
+  });
+
+  it("backs every pillar with at least one application", () => {
+    for (const p of getSolutionPillars()) {
+      expect(getSolutions().some((s) => s.areas.includes(p.area))).toBe(true);
+    }
   });
 });

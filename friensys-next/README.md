@@ -113,6 +113,14 @@ pnpm test:e2e:ui      # Playwright interactive UI
 pnpm format           # Prettier format
 ```
 
+## Run with Docker
+
+```bash
+docker compose up -d --build  # http://localhost:3010 (set WEB_PORT to change)
+```
+
+This builds the static site and serves it with nginx, for local previews. `nginx.conf` mirrors the redirects in `public/web.config`, which IIS uses. `NEXT_PUBLIC_` values can be set in `.env`; run the command again after changing them.
+
 ## Content
 
 Blog posts live in `content/posts/*.mdx`. Legal documents in `content/legal/*.mdx`. JSON content (products, schools, modules, case studies) in `content/*.json`. All JSON content is validated at build time via Zod schemas in `lib/content.ts`.

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
-import { getProducts, getServices } from "@/lib/content";
+import { getProducts, getServices, getSolutions } from "@/lib/content";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { AuroraButton } from "@/components/ui/AuroraButton";
 import { DynIcon } from "@/components/ui/DynIcon";
@@ -48,11 +48,11 @@ const timeline = [
   { year: "2020", event: "Online class module released during the COVID-19 school closures." },
   { year: "2021", event: "Partnership with DigitechNomads for enterprise sales." },
   { year: "2022", event: "Incorporated as Friensys Info Labs. Transport GPS and online fee payments launched." },
-  { year: "2023", event: "OD-SAS device test monitoring and the Customer Loyalty platform released." },
+  { year: "2023", event: "Customer Loyalty platform released." },
   { year: "2024", event: "Education CRM announced, along with our plans for AI in school administration." },
 ];
 
-const productSlugs = ["school-erp", "education-crm", "customer-loyalty", "escalation", "odsas"];
+const productSlugs = ["school-erp", "education-crm", "customer-loyalty", "escalation"];
 
 export default function AboutPage() {
   const products = getProducts().filter((p) => productSlugs.includes(p.slug));
@@ -68,7 +68,7 @@ export default function AboutPage() {
               as="h1"
               align="left"
               title="We build software for businesses, and run our own"
-              subtitle="Friensys Info Labs is a founder-led team in Greater Noida. We build custom software and AI for startups, SMEs and mid-size businesses."
+              subtitle="Friensys Info Labs is a founder-led team in Greater Noida. We build custom software, automate workflows and add AI for startups, SMEs and mid-size businesses."
             />
             <div className="mt-8 flex flex-wrap gap-4">
               <AuroraButton href="/contact?intent=consultation">Book a free consultation</AuroraButton>
@@ -102,7 +102,7 @@ export default function AboutPage() {
             <p>
               Running that product taught us what happens after launch: the support calls, the odd
               cases, the changes nobody planned for. We went on to build platforms for admissions,
-              customer loyalty, complaint handling and device testing.
+              customer loyalty and complaint handling.
             </p>
             <p>
               Today we bring that experience to other companies. We build new products and AI
@@ -161,6 +161,28 @@ export default function AboutPage() {
                         aria-hidden="true"
                       />
                       <span className="flex-1">{p.name}</span>
+                      <ArrowRight
+                        className="h-4 w-4 shrink-0 text-text-muted group-hover:text-accent-primary"
+                        aria-hidden="true"
+                      />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <h3 className="mb-4 mt-10 font-semibold text-text-primary">New, preparing for launch</h3>
+              <ul className="divide-y divide-border-subtle border-y border-border-subtle">
+                {getSolutions().map((s) => (
+                  <li key={s.slug}>
+                    <Link
+                      href={`/solutions/${s.slug}`}
+                      className="group flex items-center gap-4 py-5 font-semibold text-text-primary hover:text-accent-primary"
+                    >
+                      <DynIcon
+                        name={s.icon}
+                        className="h-5 w-5 shrink-0 text-accent-primary"
+                        aria-hidden="true"
+                      />
+                      <span className="flex-1">{s.name}</span>
                       <ArrowRight
                         className="h-4 w-4 shrink-0 text-text-muted group-hover:text-accent-primary"
                         aria-hidden="true"

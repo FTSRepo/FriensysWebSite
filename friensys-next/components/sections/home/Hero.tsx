@@ -7,8 +7,8 @@ function formatStat(value: number, format: string) {
 
 const flow = [
   { step: "Idea", note: "Audit & scope" },
-  { step: "Build", note: "MVP or system" },
-  { step: "AI", note: "Agents, document AI, analytics" },
+  { step: "Build", note: "Custom software & workflows" },
+  { step: "AI", note: "Added where it saves real work" },
   { step: "Scale", note: "Run, support, improve" },
 ];
 
@@ -23,7 +23,7 @@ export function Hero() {
       <div className="mx-auto grid max-w-[1200px] gap-14 px-4 sm:px-6 lg:grid-cols-[1.15fr_1fr] lg:items-center lg:px-8">
         <div>
           <p className="text-sm font-semibold uppercase tracking-widest text-accent-primary">
-            AI that works inside your business
+            Custom software, workflows and AI
           </p>
           <h1 className="mt-5 text-4xl font-bold leading-[1.08] text-text-primary sm:text-5xl lg:text-6xl">
             Build what&apos;s next.
@@ -31,9 +31,9 @@ export function Hero() {
             Modernise what works.
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-text-secondary">
-            Friensys designs, builds and runs AI-powered software for startups,
-            SMEs and growing mid-size businesses — led by engineers with 20+
-            years of enterprise technology experience.
+            We build custom software, automate everyday workflows and add AI to
+            the systems you already use. For startups, SMEs and mid-size
+            businesses, led by engineers with 20+ years of enterprise experience.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <AuroraButton href="/contact?intent=consultation" size="lg">

@@ -3,13 +3,15 @@
     {
       "label": "Services",
       "items": [
-        { "label": "Agentic AI", "href": "/services/agentic-ai", "description": "Architecture and development of AI agents" },
-        { "label": "AI & ML Solutions", "href": "/services/ai-solutions", "description": "Assistants, document AI, RAG, predictive analytics" },
         { "label": "Custom Software & MVP", "href": "/services/custom-software", "description": "Web, mobile and SaaS products built from scratch" },
+        { "label": "Workflow Automation", "href": "/services/workflow-automation", "description": "Orders, approvals and follow-ups that run themselves" },
+        { "label": "AI Integration & Solutions", "href": "/services/ai-solutions", "description": "Assistants, document AI, RAG, predictive analytics" },
+        { "label": "Agentic AI", "href": "/services/agentic-ai", "description": "Architecture and development of AI agents" },
         { "label": "Modernisation & Support", "href": "/services/modernisation-support", "description": "Legacy upgrades, cloud, AMC and dedicated teams" },
         { "label": "Technology Consulting", "href": "/services/consulting", "description": "CTO-as-a-service, AI audits, architecture reviews" },
         { "label": "How we engage", "href": "/services#engagements", "description": "Audits, pilots, projects and dedicated teams" },
-        { "label": "Our AI approach", "href": "/ai", "description": "Responsible AI principles and product AI roadmap" }
+        { "label": "Our AI approach", "href": "/ai", "description": "Responsible AI principles and product AI roadmap" },
+        { "label": "Pricing", "href": "/pricing", "description": "How each type of project is priced" }
       ]
     },
     {
@@ -30,7 +32,9 @@
         { "label": "College ERP", "href": "/products/college-erp", "description": "Higher-ed academics, hostel and alumni" },
         { "label": "Customer Loyalty", "href": "/products/customer-loyalty", "description": "Points, tiers, coupons and campaigns" },
         { "label": "Escalation System", "href": "/products/escalation", "description": "Ticket routing with SLA tracking" },
-        { "label": "OD-SAS", "href": "/products/odsas", "description": "Device test monitoring" }
+        { "label": "WhatsApp Order Desk", "href": "/solutions/whatsapp-order-automation", "description": "New: WhatsApp orders into Tally" },
+        { "label": "Lending CRM & Operations", "href": "/solutions/lending-crm-operations", "description": "New: from enquiry to repayment" },
+        { "label": "Social Comment Desk", "href": "/solutions/instagram-whatsapp-replies", "description": "New: Instagram replies from WhatsApp" }
       ]
     },
     { "label": "Case studies", "href": "/case-studies" },
@@ -39,12 +43,14 @@
   ],
   "footer": {
     "Services": [
-      { "label": "Agentic AI", "href": "/services/agentic-ai" },
-      { "label": "AI & ML Solutions", "href": "/services/ai-solutions" },
       { "label": "Custom Software & MVP", "href": "/services/custom-software" },
+      { "label": "Workflow Automation", "href": "/services/workflow-automation" },
+      { "label": "AI Integration & Solutions", "href": "/services/ai-solutions" },
+      { "label": "Agentic AI", "href": "/services/agentic-ai" },
       { "label": "Modernisation & Support", "href": "/services/modernisation-support" },
       { "label": "Technology Consulting", "href": "/services/consulting" },
-      { "label": "Our AI approach", "href": "/ai" }
+      { "label": "Our AI approach", "href": "/ai" },
+      { "label": "Pricing", "href": "/pricing" }
     ],
     "Industries": [
       { "label": "Education", "href": "/industries/education" },
@@ -56,7 +62,8 @@
       { "label": "School ERP", "href": "/school-erp" },
       { "label": "Education CRM", "href": "/products/education-crm" },
       { "label": "Customer Loyalty", "href": "/products/customer-loyalty" },
-      { "label": "All products", "href": "/products" }
+      { "label": "All products", "href": "/products" },
+      { "label": "New applications", "href": "/solutions" }
     ],
     "Company": [
       { "label": "About", "href": "/about" },

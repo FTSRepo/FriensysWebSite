@@ -1,4 +1,4 @@
-import { getProducts, getModules, getServices, getIndustries } from "@/lib/content";
+import { getProducts, getModules, getServices, getIndustries, getSolutions } from "@/lib/content";
 import { posts } from "@/.velite";
 
 export const dynamic = "force-static";
@@ -16,7 +16,7 @@ export function GET() {
 
 ## About Friensys
 
-Friensys Info Labs is an agentic AI, generative AI and custom software development company based in Greater Noida, India. We build AI agents, document AI, knowledge assistants and predictive analytics; develop custom software and MVPs; modernise and support existing systems; and provide technology consulting. Clients are startups, SMEs and mid-size businesses.
+Friensys Info Labs is a custom software development, workflow automation and AI integration company based in Greater Noida, India. We build custom applications, automated workflows, AI agents, document AI, knowledge assistants and predictive analytics; develop custom software and MVPs; modernise and support existing systems; and provide technology consulting. Clients are startups, SMEs and mid-size businesses.
 
 Building and deploying products since 2017, incorporated in 2022, and led by founders with 20+ years of enterprise technology experience. Our own products are used by 100+ institutions, ranging from 200 to 3,000+ students.
 
@@ -37,6 +37,20 @@ Slug: ${p.slug}
 Tagline: ${p.tagline}
 Summary: ${p.summary}
 Features: ${p.features.join(", ")}
+`
+  )
+  .join("\n")}
+
+## New applications (built by Friensys, not yet live with customers)
+
+${getSolutions()
+  .map(
+    (s) => `### ${s.name}
+URL: https://friensys.com/solutions/${s.slug}
+For: ${s.sector}
+Summary: ${s.summary}
+Status: ${s.status.label}. ${s.status.detail}
+Capabilities: ${s.capabilities.flatMap((c) => c.points).join("; ")}
 `
   )
   .join("\n")}

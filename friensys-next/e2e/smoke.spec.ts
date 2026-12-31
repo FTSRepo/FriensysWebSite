@@ -1,20 +1,27 @@
 import { test, expect } from "@playwright/test";
 
 const pages = [
-  { path: "/", h1: /Friensys|school|ERP/i },
+  { path: "/", h1: /build what.s next/i },
   { path: "/school-erp", h1: /school ERP|management/i },
   { path: "/products", h1: /products|management needs/i },
   { path: "/ai", h1: /AI|school administrators/i },
-  { path: "/pricing", h1: /pricing|plans/i },
-  { path: "/customers", h1: /customers|schools/i },
+  { path: "/pricing", h1: /software, workflow and AI/i },
+  { path: "/case-studies", h1: /runs in production/i },
+  { path: "/case-studies/whatsapp-order-automation", h1: /Tally orders/i },
   { path: "/about", h1: /build software for businesses/i },
-  { path: "/contact", h1: /contact|get in touch/i },
+  { path: "/contact", h1: /talk to friensys/i },
   { path: "/security", h1: /security|data/i },
-  { path: "/services", h1: /services|software/i },
+  { path: "/services", h1: /workflow automation/i },
+  { path: "/services/workflow-automation", h1: /workflow automation/i },
   { path: "/blog", h1: /blog|insights/i },
-  { path: "/careers", h1: /careers|work/i },
+  { path: "/careers", h1: /build AI agents/i },
   { path: "/legal/privacy-policy", h1: /privacy/i },
   { path: "/legal/terms-of-service", h1: /terms/i },
+  { path: "/solutions", h1: /CRM, AI and workflow/i },
+  { path: "/solutions/whatsapp-order-automation", h1: /WhatsApp Order Desk/i },
+  { path: "/solutions/lending-crm-operations", h1: /Lending CRM/i },
+  { path: "/solutions/instagram-whatsapp-replies", h1: /Social Comment Desk/i },
+  { path: "/legal/cancellation-policy", h1: /cancellation/i },
   { path: "/legal/refund-policy", h1: /refund/i },
   { path: "/legal/dpdpa-compliance", h1: /dpdpa|compliance/i },
   { path: "/legal/cookie-policy", h1: /cookie/i },
@@ -41,7 +48,7 @@ for (const { path, h1 } of pages) {
 }
 
 test("product slug page renders", async ({ page }) => {
-  const response = await page.goto("/products/fee-management");
+  const response = await page.goto("/products/fees-management");
   expect(response?.status()).toBe(200);
   await expect(page.locator("h1").first()).toBeVisible();
 });
@@ -73,4 +80,23 @@ test("robots.txt is accessible", async ({ page }) => {
 test("llms.txt is accessible", async ({ page }) => {
   const response = await page.goto("/llms.txt");
   expect(response?.status()).toBe(200);
+});
+
+test("header menu stays open after a click and while moving to a link", async ({ page }) => {
+  await page.setViewportSize({ width: 1360, height: 800 });
+  await page.goto("/");
+  const button = page.getByRole("button", { name: "Our Platforms" });
+  const link = page.locator('header a[href="/products/escalation"]');
+  await button.click();
+  await page.waitForTimeout(400);
+  await expect(link).toBeVisible();
+
+  // Leaving the panel briefly must not close it.
+  await page.mouse.move(5, 400);
+  await page.waitForTimeout(100);
+  await link.hover();
+  await page.waitForTimeout(500);
+  await link.click();
+  await expect(page).toHaveURL(/\/products\/escalation$/);
+  await expect(link).toBeHidden();
 });

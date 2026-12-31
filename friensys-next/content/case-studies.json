@@ -198,5 +198,113 @@
         }
       ]
     }
+  ],
+  "builds": [
+    {
+      "slug": "whatsapp-order-automation",
+      "client": "WhatsApp Order Desk",
+      "industry": "Distribution and wholesale",
+      "industries": [
+        "retail"
+      ],
+      "location": "Friensys product",
+      "logo": "/brand/friensys-logo.png",
+      "title": "Turning WhatsApp voice notes into Tally orders without letting AI near the price",
+      "summary": "Distributors take orders by voice note, photo and half-finished message. We built a system that reads them, asks when it isn't sure and leaves every price and credit decision to fixed rules and people.",
+      "seoDescription": "How we built WhatsApp ordering for distributors: AI reads voice notes and photos, Tally sets the price, and a manager approves credit before the order is written.",
+      "services": [
+        "Custom software",
+        "Workflow automation",
+        "AI integration"
+      ],
+      "products": [],
+      "challenge": [
+        "Orders arrive in Hindi, English and Hinglish, as text, voice notes and photos of handwritten lists",
+        "A wrong price or a duplicate order costs the distributor money and trust",
+        "Tally runs on an office PC that is sometimes switched off or offline"
+      ],
+      "solution": [
+        "AI reads products and quantities, then matches them to the distributor's own catalogue",
+        "Prices come only from Tally data, and an item without a verified price isn't quoted",
+        "The customer confirms a priced summary before anything is ordered",
+        "Orders over the credit limit go to a manager for approval in the mobile app",
+        "A small Windows service writes to TallyPrime, and orders wait in a queue while the PC is offline",
+        "Each order carries its own reference, so a retry doesn't create a second one"
+      ],
+      "outcomes": [
+        "Built and tested with WhatsApp and Tally simulators",
+        "Checks with the live AI, WhatsApp and Tally services come next, as part of the first pilot"
+      ]
+    },
+    {
+      "slug": "lending-crm-operations",
+      "client": "Lending CRM & Operations",
+      "industry": "Financial services",
+      "industries": [
+        "finance-logistics-manufacturing"
+      ],
+      "location": "Friensys product",
+      "logo": "/brand/friensys-logo.png",
+      "title": "One lending system where AI can summarise a case but never decide it",
+      "summary": "A loan passes through sales, credit, finance, collections and support. We built one platform for the whole journey, with two-person approvals on money and AI limited to summaries and drafts.",
+      "seoDescription": "How we built a lending platform covering enquiry to repayment, with two-person payout approval, separate lender data and AI limited to summaries and drafts.",
+      "services": [
+        "Custom software",
+        "Workflow automation",
+        "AI integration"
+      ],
+      "products": [],
+      "challenge": [
+        "Each team keeps its own records, so follow-ups are missed and approvals can't be traced",
+        "Payouts, waivers and settlements need control that doesn't rest on one person",
+        "Case files hold personal data that shouldn't reach an AI model"
+      ],
+      "solution": [
+        "Separate consoles for lenders, employers and borrowers, working from the same records",
+        "One finance officer requests a payout and another approves it",
+        "Policy checks run by rule, and a credit officer makes the decision",
+        "AI prepares case summaries and draft replies, and staff review everything",
+        "Personal details are left out or replaced before case data reaches the AI",
+        "Each lender's data is separated in the database, with an audit log of important actions"
+      ],
+      "outcomes": [
+        "The full journey runs today on demo data, with identity checks, credit bureau and payments simulated",
+        "Live provider connections and a lender's go-live are still ahead"
+      ]
+    },
+    {
+      "slug": "instagram-whatsapp-replies",
+      "client": "Social Comment Desk",
+      "industry": "Brands and creators",
+      "industries": [
+        "retail"
+      ],
+      "location": "Friensys product",
+      "logo": "/brand/friensys-logo.png",
+      "title": "Answering Instagram comments from WhatsApp, and posting each reply once",
+      "summary": "A buying question under a post is easy to miss. We built a workflow that sends the comment to WhatsApp and posts the owner's reply under it, with care taken over failures and retries.",
+      "seoDescription": "How we built a workflow that sends Instagram comments to WhatsApp and posts replies back, designed to handle retries, failures and unknown senders safely.",
+      "services": [
+        "Custom software",
+        "Workflow automation"
+      ],
+      "products": [],
+      "challenge": [
+        "Owners already live in WhatsApp and don't want another inbox to check",
+        "When a service times out, posting again could publish the same reply twice",
+        "Anyone could try to send the system a fake event"
+      ],
+      "solution": [
+        "Each new comment arrives as a WhatsApp alert with a link to the post",
+        "A swipe reply is posted publicly under the exact comment it answers",
+        "Before giving up on a failed reply, the system looks for it on Instagram instead of posting again",
+        "Every incoming event is checked for a genuine signature, and unknown numbers are ignored",
+        "An hourly alert limit covers busy posts, and failures are emailed to the team"
+      ],
+      "outcomes": [
+        "The first version is built, for one Instagram account and one person replying",
+        "Testing with live Instagram and WhatsApp accounts is the next step"
+      ]
+    }
   ]
 }

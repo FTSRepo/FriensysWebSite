@@ -1,6 +1,282 @@
 {
   "services": [
     {
+      "slug": "custom-software",
+      "name": "Custom Software & MVP",
+      "seoTitle": "Custom Software & MVP Development Company",
+      "h1": "Custom Software & MVP Development",
+      "short": "Web apps, mobile apps, SaaS products and custom ERP or CRM systems, built around how your business works.",
+      "seoDescription": "Custom software and MVP development company in India. We build web, mobile and SaaS products from first MVP to a platform that scales. Founder-led.",
+      "icon": "Code2",
+      "hero": {
+        "title": "From idea to launch-ready product",
+        "promise": "For founders and growing businesses that need software built properly the first time. A senior team designs, builds and ships your MVP, then scales it as your users grow — with AI built in where it pays off."
+      },
+      "problems": [
+        "You have an idea and a deadline, but no engineering team yet",
+        "Off-the-shelf tools don't fit how your business actually works",
+        "A previous vendor delivered something that can't scale",
+        "You need AI features in your product, not a slide about them"
+      ],
+      "deliverables": [
+        {
+          "title": "MVP in weeks",
+          "body": "Scoped to the smallest product that proves your idea, built to production standards so you don't rebuild later."
+        },
+        {
+          "title": "Web & mobile apps",
+          "body": "React and Next.js web apps, React Native mobile apps, one codebase where it makes sense."
+        },
+        {
+          "title": "SaaS platforms",
+          "body": "Multi-tenant architecture, billing, roles and admin consoles for subscription products."
+        },
+        {
+          "title": "Custom ERP & CRM",
+          "body": "Operations software shaped around your workflow — the same engineering behind our own ERP and CRM products."
+        },
+        {
+          "title": "AI-ready from day one",
+          "body": "LLM features, search and analytics designed into the data model, not bolted on."
+        },
+        {
+          "title": "Product team on demand",
+          "body": "Designers, full-stack and AI engineers who stay with your product after launch."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Startup MVP",
+          "body": "The smallest product that proves your idea with real users: web or mobile, authentication, payments and analytics, built to production standards."
+        },
+        {
+          "title": "SaaS platform",
+          "body": "Multi-tenant architecture, subscription billing, roles and an admin console, designed to grow from the first customer to thousands."
+        },
+        {
+          "title": "Internal operations software",
+          "body": "Custom ERP, CRM or workflow tools shaped around how your team actually works, replacing spreadsheets and disconnected tools."
+        },
+        {
+          "title": "AI-enabled product",
+          "body": "A product where LLM features, search and analytics are part of the data model from the start rather than added later."
+        }
+      ],
+      "tech": [
+        "React",
+        "Next.js",
+        "React Native",
+        "Node.js",
+        "Python / FastAPI",
+        ".NET",
+        "PostgreSQL",
+        "MongoDB",
+        "AWS",
+        "Azure"
+      ],
+      "relatedProducts": [
+        "school-erp",
+        "customer-loyalty"
+      ],
+      "faqs": [
+        {
+          "q": "How long does an MVP take?",
+          "a": "Most MVPs we scope land between 6 and 12 weeks. We agree the scope in writing before we start, so the timeline is a commitment, not a guess."
+        },
+        {
+          "q": "Who owns the code?",
+          "a": "You do. Source code, infrastructure accounts and documentation are handed over to you."
+        },
+        {
+          "q": "Can you keep working with us after launch?",
+          "a": "Yes. Most clients move to a dedicated team or a support retainer once the product is live."
+        }
+      ]
+    },
+    {
+      "slug": "workflow-automation",
+      "name": "Workflow Automation",
+      "seoTitle": "Workflow Automation Services in India",
+      "h1": "Workflow Automation Services",
+      "short": "Orders, approvals, reminders and follow-ups that move between your tools without manual chasing.",
+      "seoDescription": "Workflow automation for SMEs in India: orders, approvals, reminders and follow-ups across WhatsApp, Tally, CRM and ERP, with people in control of decisions.",
+      "icon": "Workflow",
+      "hero": {
+        "title": "Let the routine steps run themselves",
+        "promise": "We map how work moves through your business, then build software that carries it from one step to the next: capturing requests, checking rules, asking the right person to approve and updating your records. We use AI only where a message or document has to be understood."
+      },
+      "problems": [
+        "Orders arrive on WhatsApp and are typed again into the accounts system",
+        "Approvals wait in someone's inbox and nobody knows where they stand",
+        "Follow-ups and payment reminders depend on one person remembering",
+        "The same data is copied between spreadsheets, CRM and accounts"
+      ],
+      "deliverables": [
+        {
+          "title": "Process mapping",
+          "body": "We write down each step, rule, exception and owner before building anything."
+        },
+        {
+          "title": "System integration",
+          "body": "Connect WhatsApp, email, Tally, CRM, ERP and your own databases so data is entered once."
+        },
+        {
+          "title": "Approvals and roles",
+          "body": "Send each decision to the right person, with limits on who can approve what."
+        },
+        {
+          "title": "Reminders and follow-ups",
+          "body": "Scheduled messages and tasks for dues, renewals and enquiries that need a reply."
+        },
+        {
+          "title": "AI where it helps",
+          "body": "Read free-text messages and documents, then hand the result to clear business rules."
+        },
+        {
+          "title": "Tracking and audit trail",
+          "body": "See where every item stands, who acted on it and what failed."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "WhatsApp orders into Tally",
+          "body": "Turn an order message into a checked draft, get it approved and create the voucher in Tally."
+        },
+        {
+          "title": "Enquiry to follow-up",
+          "body": "Collect leads from every source, assign them and remind the owner until each one is answered."
+        },
+        {
+          "title": "Loan application to repayment",
+          "body": "Move an application through document checks, approval, disbursal and repayment reminders."
+        },
+        {
+          "title": "Purchase and expense approvals",
+          "body": "Route requests by amount and department, and keep a record of every decision."
+        }
+      ],
+      "tech": [
+        "WhatsApp Business API",
+        "Tally integration",
+        "REST APIs and webhooks",
+        "Python / FastAPI",
+        "Node.js",
+        "PostgreSQL",
+        "AWS",
+        "Azure"
+      ],
+      "relatedProducts": [
+        "education-crm",
+        "escalation"
+      ],
+      "faqs": [
+        {
+          "q": "Do we have to replace our current software?",
+          "a": "Usually not. We connect the tools you already use and build only the missing steps. If a tool can't be connected, we tell you before work starts."
+        },
+        {
+          "q": "Does workflow automation need AI?",
+          "a": "Often it doesn't. Clear rules handle most steps. We add AI where someone has to read a message or document, and a person approves anything that touches customers or money."
+        },
+        {
+          "q": "Where should we start?",
+          "a": "With one workflow that happens often and is easy to describe. We agree the scope, the price and the result it should improve before building."
+        }
+      ]
+    },
+    {
+      "slug": "ai-solutions",
+      "name": "AI Integration & Solutions",
+      "seoTitle": "AI & ML Development Services: RAG, Document AI",
+      "h1": "AI & Generative AI Development Services",
+      "short": "AI assistants, document reading and predictive analytics added to the software you already run.",
+      "seoDescription": "AI and ML development services in India: RAG assistants, document AI, AI agents and predictive analytics that work inside the software you already run.",
+      "icon": "Brain",
+      "hero": {
+        "title": "AI that works inside your business",
+        "promise": "We turn the data you already have — enquiries, invoices, purchase orders, test reports, customer history — into faster decisions and less manual work. One business problem, one fixed-scope pilot, measured against a real KPI."
+      },
+      "problems": [
+        "Your team answers the same customer, parent or supplier questions all day",
+        "Invoices, POs and application forms are still typed in by hand",
+        "Leads, dues and churn are spotted too late to act on",
+        "Reports exist, but nobody can ask them a simple question"
+      ],
+      "deliverables": [
+        {
+          "title": "AI assistants",
+          "body": "Assistants on WhatsApp, web and internal tools that answer queries and hand over to a person when needed. For multi-step agents, see Agentic AI."
+        },
+        {
+          "title": "Generative AI & LLM integration",
+          "body": "OpenAI, Anthropic Claude and Llama integrated into your existing software, with guardrails and cost tracking."
+        },
+        {
+          "title": "Document intelligence",
+          "body": "Extract and validate data from invoices, forms, POs and applications; flag mismatches before money moves."
+        },
+        {
+          "title": "Knowledge assistants (RAG)",
+          "body": "Ask questions of your own documents, policies and manuals, with answers that cite their source."
+        },
+        {
+          "title": "Predictive analytics",
+          "body": "Lead scoring, demand forecasting, churn and dues prediction built on your own history."
+        },
+        {
+          "title": "Natural-language dashboards",
+          "body": "Smart dashboards your managers can question in plain English."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "RAG assistant for internal SOPs",
+          "body": "Staff ask questions of policies, manuals and SOPs in plain language and get answers that cite the exact document and section."
+        },
+        {
+          "title": "Document AI for invoices and contracts",
+          "body": "Extract fields from invoices, POs, KYC forms and contracts, validate them against your records and route exceptions for review."
+        },
+        {
+          "title": "LLM features inside your product",
+          "body": "Summaries, smart search, drafting and classification added to your existing software, with cost per request tracked from day one."
+        },
+        {
+          "title": "Predictive analytics on your own data",
+          "body": "Lead scoring, demand forecasting and churn or dues prediction trained on your history and surfaced where your team already works."
+        }
+      ],
+      "tech": [
+        "OpenAI",
+        "Anthropic Claude",
+        "Llama",
+        "LangChain",
+        "RAG",
+        "Vector search",
+        "scikit-learn",
+        "PyTorch",
+        "Python / FastAPI"
+      ],
+      "relatedProducts": [
+        "ai-suite",
+        "education-crm"
+      ],
+      "faqs": [
+        {
+          "q": "How do we start with AI without a big budget?",
+          "a": "With an AI Opportunity Audit: one or two sessions and a written report naming your top three use cases, expected impact, cost and the data each one needs. If one is worth doing, we run a fixed-scope 4–6 week pilot measured against a business KPI."
+        },
+        {
+          "q": "Is our data safe?",
+          "a": "Your data stays yours. We use test or consented data for demos, keep a human in the loop for anything customer-facing or money-related, and log AI outputs for audit. For student and personal data we design to India's DPDP Act."
+        },
+        {
+          "q": "Will the AI make mistakes?",
+          "a": "Any AI can. That is why money, admissions and customer-facing replies go through human review, and why every pilot is measured before it is scaled."
+        }
+      ]
+    },
+    {
       "slug": "agentic-ai",
       "name": "Agentic AI Architecture & Development",
       "seoTitle": "Agentic AI Development Company in India",
@@ -112,192 +388,6 @@
         {
           "q": "Do you have AI engineers, or is this outsourced?",
           "a": "Our founders lead agentic architecture personally and we have AI engineers in-house who build and run the systems."
-        }
-      ]
-    },
-    {
-      "slug": "ai-solutions",
-      "name": "AI & ML Solutions",
-      "seoTitle": "AI & ML Development Services: RAG, Document AI",
-      "h1": "AI & Generative AI Development Services",
-      "short": "AI agents, document AI, RAG assistants and predictive analytics that work inside the software you already run.",
-      "seoDescription": "AI and ML development services in India: RAG assistants, document AI, AI agents and predictive analytics that work inside the software you already run.",
-      "icon": "Brain",
-      "hero": {
-        "title": "AI that works inside your business",
-        "promise": "We turn the data you already have — enquiries, invoices, purchase orders, test reports, customer history — into faster decisions and less manual work. One business problem, one fixed-scope pilot, measured against a real KPI."
-      },
-      "problems": [
-        "Your team answers the same customer, parent or supplier questions all day",
-        "Invoices, POs and application forms are still typed in by hand",
-        "Leads, dues and churn are spotted too late to act on",
-        "Reports exist, but nobody can ask them a simple question"
-      ],
-      "deliverables": [
-        {
-          "title": "AI assistants",
-          "body": "Assistants on WhatsApp, web and internal tools that answer queries and hand over to a person when needed. For multi-step agents, see Agentic AI."
-        },
-        {
-          "title": "Generative AI & LLM integration",
-          "body": "OpenAI, Anthropic Claude and Llama integrated into your existing software, with guardrails and cost tracking."
-        },
-        {
-          "title": "Document intelligence",
-          "body": "Extract and validate data from invoices, forms, POs and applications; flag mismatches before money moves."
-        },
-        {
-          "title": "Knowledge assistants (RAG)",
-          "body": "Ask questions of your own documents, policies and manuals, with answers that cite their source."
-        },
-        {
-          "title": "Predictive analytics",
-          "body": "Lead scoring, demand forecasting, churn and dues prediction built on your own history."
-        },
-        {
-          "title": "Natural-language dashboards",
-          "body": "Smart dashboards your managers can question in plain English."
-        }
-      ],
-      "useCases": [
-        {
-          "title": "RAG assistant for internal SOPs",
-          "body": "Staff ask questions of policies, manuals and SOPs in plain language and get answers that cite the exact document and section."
-        },
-        {
-          "title": "Document AI for invoices and contracts",
-          "body": "Extract fields from invoices, POs, KYC forms and contracts, validate them against your records and route exceptions for review."
-        },
-        {
-          "title": "LLM features inside your product",
-          "body": "Summaries, smart search, drafting and classification added to your existing software, with cost per request tracked from day one."
-        },
-        {
-          "title": "Predictive analytics on your own data",
-          "body": "Lead scoring, demand forecasting and churn or dues prediction trained on your history and surfaced where your team already works."
-        }
-      ],
-      "tech": [
-        "OpenAI",
-        "Anthropic Claude",
-        "Llama",
-        "LangChain",
-        "RAG",
-        "Vector search",
-        "scikit-learn",
-        "PyTorch",
-        "Python / FastAPI"
-      ],
-      "relatedProducts": [
-        "ai-suite",
-        "odsas",
-        "education-crm"
-      ],
-      "faqs": [
-        {
-          "q": "How do we start with AI without a big budget?",
-          "a": "With an AI Opportunity Audit: one or two sessions and a written report naming your top three use cases, expected impact, cost and the data each one needs. If one is worth doing, we run a fixed-scope 4–6 week pilot measured against a business KPI."
-        },
-        {
-          "q": "Is our data safe?",
-          "a": "Your data stays yours. We use test or consented data for demos, keep a human in the loop for anything customer-facing or money-related, and log AI outputs for audit. For student and personal data we design to India's DPDP Act."
-        },
-        {
-          "q": "Will the AI make mistakes?",
-          "a": "Any AI can. That is why money, admissions and customer-facing replies go through human review, and why every pilot is measured before it is scaled."
-        }
-      ]
-    },
-    {
-      "slug": "custom-software",
-      "name": "Custom Software & MVP",
-      "seoTitle": "Custom Software & MVP Development Company",
-      "h1": "Custom Software & MVP Development",
-      "short": "Web, mobile and SaaS products built from scratch — from first MVP to a platform that scales.",
-      "seoDescription": "Custom software and MVP development company in India. We build web, mobile and SaaS products from first MVP to a platform that scales. Founder-led.",
-      "icon": "Code2",
-      "hero": {
-        "title": "From idea to launch-ready product",
-        "promise": "For founders and growing businesses that need software built properly the first time. A senior team designs, builds and ships your MVP, then scales it as your users grow — with AI built in where it pays off."
-      },
-      "problems": [
-        "You have an idea and a deadline, but no engineering team yet",
-        "Off-the-shelf tools don't fit how your business actually works",
-        "A previous vendor delivered something that can't scale",
-        "You need AI features in your product, not a slide about them"
-      ],
-      "deliverables": [
-        {
-          "title": "MVP in weeks",
-          "body": "Scoped to the smallest product that proves your idea, built to production standards so you don't rebuild later."
-        },
-        {
-          "title": "Web & mobile apps",
-          "body": "React and Next.js web apps, React Native mobile apps, one codebase where it makes sense."
-        },
-        {
-          "title": "SaaS platforms",
-          "body": "Multi-tenant architecture, billing, roles and admin consoles for subscription products."
-        },
-        {
-          "title": "Custom ERP & CRM",
-          "body": "Operations software shaped around your workflow — the same engineering behind our own ERP and CRM products."
-        },
-        {
-          "title": "AI-ready from day one",
-          "body": "LLM features, search and analytics designed into the data model, not bolted on."
-        },
-        {
-          "title": "Product team on demand",
-          "body": "Designers, full-stack and AI engineers who stay with your product after launch."
-        }
-      ],
-      "useCases": [
-        {
-          "title": "Startup MVP",
-          "body": "The smallest product that proves your idea with real users: web or mobile, authentication, payments and analytics, built to production standards."
-        },
-        {
-          "title": "SaaS platform",
-          "body": "Multi-tenant architecture, subscription billing, roles and an admin console, designed to grow from the first customer to thousands."
-        },
-        {
-          "title": "Internal operations software",
-          "body": "Custom ERP, CRM or workflow tools shaped around how your team actually works, replacing spreadsheets and disconnected tools."
-        },
-        {
-          "title": "AI-enabled product",
-          "body": "A product where LLM features, search and analytics are part of the data model from the start rather than added later."
-        }
-      ],
-      "tech": [
-        "React",
-        "Next.js",
-        "React Native",
-        "Node.js",
-        "Python / FastAPI",
-        ".NET",
-        "PostgreSQL",
-        "MongoDB",
-        "AWS",
-        "Azure"
-      ],
-      "relatedProducts": [
-        "school-erp",
-        "customer-loyalty"
-      ],
-      "faqs": [
-        {
-          "q": "How long does an MVP take?",
-          "a": "Most MVPs we scope land between 6 and 12 weeks. We agree the scope in writing before we start, so the timeline is a commitment, not a guess."
-        },
-        {
-          "q": "Who owns the code?",
-          "a": "You do. Source code, infrastructure accounts and documentation are handed over to you."
-        },
-        {
-          "q": "Can you keep working with us after launch?",
-          "a": "Yes. Most clients move to a dedicated team or a support retainer once the product is live."
         }
       ]
     },

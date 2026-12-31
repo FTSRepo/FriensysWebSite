@@ -19,7 +19,19 @@
   ],
   "pricing": [
     {
-      "q": "Why don't you publish pricing?",
+      "q": "Is the project price fixed?",
+      "a": "For fixed-scope projects, yes. We agree the scope, timeline and price before we write code. A dedicated team is quoted separately, based on the people you need and for how long."
+    },
+    {
+      "q": "Can we start small?",
+      "a": "Yes. An AI Opportunity Audit takes one or two sessions and gives you a written report. An AI pilot takes 4 to 6 weeks and puts one feature live on your own data."
+    },
+    {
+      "q": "Who owns the code of a custom project?",
+      "a": "You do. Source code, infrastructure accounts and documentation are handed over to you."
+    },
+    {
+      "q": "How is the School ERP priced?",
       "a": "School ERP pricing depends on student count, modules selected, and onboarding requirements. We share a tailored quote within 48 hours of a discovery call — no haggling, no surprises."
     },
     {

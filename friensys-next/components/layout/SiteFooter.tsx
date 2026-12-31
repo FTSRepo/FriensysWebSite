@@ -12,7 +12,7 @@ export function SiteFooter() {
     <footer className="border-t border-border-subtle bg-bg-elevated">
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8 py-16">
         {/* Brand row */}
-        <div className="flex flex-col lg:flex-row gap-12 mb-12">
+        <div className="flex flex-col xl:flex-row gap-12 mb-12">
           {/* Brand block */}
           <div className="flex-shrink-0 max-w-xs">
             <Link href="/" className="flex items-center gap-2.5 mb-3">
@@ -29,9 +29,9 @@ export function SiteFooter() {
               {site.tagline}
             </p>
             <p className="text-xs text-text-muted leading-relaxed mb-5">
-              Friensys Info Labs is an AI-first software and consulting
-              partner — custom software, AI solutions, modernisation and our
-              own products used by 100+ institutions. Building in Greater Noida since 2017.
+              Friensys Info Labs builds custom software, workflow
+              automation and AI integrations, and runs its own products used by 100+
+              institutions. Building in Greater Noida since 2017.
             </p>
             <div className="flex flex-wrap gap-2">
               <Badge variant="dpdpa">DPDPA aligned</Badge>

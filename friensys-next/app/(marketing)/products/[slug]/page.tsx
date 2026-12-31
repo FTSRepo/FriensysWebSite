@@ -69,7 +69,7 @@ export default async function ProductPage({ params }: Props) {
                   {product.primaryCta.label}
                 </AuroraButton>
                 {SCHOOL_PRODUCTS.has(product.slug) ? (
-                  <AuroraButton href="/pricing" variant="outline">
+                  <AuroraButton href="/pricing#school-erp" variant="outline">
                     View pricing
                   </AuroraButton>
                 ) : (

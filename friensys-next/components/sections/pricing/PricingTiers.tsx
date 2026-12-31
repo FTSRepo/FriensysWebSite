@@ -32,7 +32,6 @@ const tiers = [
       "Transport + GPS",
       "Library management",
       "HR + Payroll",
-      "OD-SAS (faculty substitution)",
       "Admin-AI features (as they ship)",
     ],
     cta: "Get a Growth quote",
@@ -43,15 +42,15 @@ const tiers = [
 
 export function PricingTiers() {
   return (
-    <section className="py-24 sm:py-32">
+    <section id="school-erp" className="scroll-mt-16 border-t border-border-subtle bg-bg-elevated py-24">
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center mb-16">
           <span className="inline-flex rounded-full border border-accent-primary/20 bg-accent-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-accent-glow mb-4">
-            Pricing
+            School ERP plans
           </span>
-          <h1 className="text-4xl font-bold text-text-primary sm:text-5xl">
+          <h2 className="text-3xl font-bold text-text-primary sm:text-4xl">
             Two ways to start. One platform.
-          </h1>
+          </h2>
           <p className="mt-4 text-lg text-text-secondary">
             Pricing depends on student count, modules, and onboarding requirements.
             We share a tailored quote within 48 hours of a call — no haggling, no surprises.
@@ -68,7 +67,7 @@ export function PricingTiers() {
               <div>
                 <div className="flex items-start justify-between mb-4">
                   <div>
-                    <h2 className="text-xl font-bold text-text-primary">{tier.name}</h2>
+                    <h3 className="text-xl font-bold text-text-primary">{tier.name}</h3>
                     <p className="mt-1 text-sm text-text-muted">{tier.tagline}</p>
                   </div>
                   {tier.highlight && <Badge variant="new">Popular</Badge>}

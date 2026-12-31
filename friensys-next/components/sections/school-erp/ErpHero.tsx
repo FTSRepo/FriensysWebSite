@@ -28,7 +28,7 @@ export function ErpHero() {
               <AuroraButton href="/contact?intent=school-erp" size="lg">
                 Book a demo
               </AuroraButton>
-              <AuroraButton href="/pricing" variant="outline" size="lg">
+              <AuroraButton href="/pricing#school-erp" variant="outline" size="lg">
                 See pricing
               </AuroraButton>
             </div>

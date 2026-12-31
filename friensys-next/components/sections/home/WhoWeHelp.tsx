@@ -15,9 +15,9 @@ const audiences = [
     icon: Store,
     title: "SMEs",
     body: "Automate the work that slows your team down — without hiring an IT department.",
-    points: ["Custom ERP & CRM", "Document AI & WhatsApp assistants", "AI on your own data"],
-    href: "/services/ai-solutions",
-    cta: "Find where AI helps",
+    points: ["Workflow automation", "Custom ERP & CRM", "Document AI & WhatsApp assistants"],
+    href: "/services/workflow-automation",
+    cta: "Automate your workflows",
   },
   {
     icon: Building2,

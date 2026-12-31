@@ -1,9 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import type { FeaturedCase } from "@/lib/content";
+import { Badge } from "@/components/ui/Badge";
+import { getSolution, type FeaturedCase } from "@/lib/content";
 
 export function FeaturedCaseCard({ study }: { study: FeaturedCase }) {
+  const status = getSolution(study.slug)?.status;
+
   return (
     <Link
       href={`/case-studies/${study.slug}`}
@@ -27,6 +30,11 @@ export function FeaturedCaseCard({ study }: { study: FeaturedCase }) {
           </p>
         </div>
       </div>
+      {status && (
+        <div className="mt-5">
+          <Badge variant="roadmap">{status.label}</Badge>
+        </div>
+      )}
       <h3 className="mt-6 text-lg font-semibold leading-snug text-text-primary">{study.title}</h3>
       <p className="mt-3 text-sm leading-relaxed text-text-secondary">{study.summary}</p>
       <ul className="mt-5 flex flex-wrap gap-2">

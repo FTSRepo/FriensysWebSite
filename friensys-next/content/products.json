@@ -135,27 +135,6 @@
       }
     },
     {
-      "slug": "odsas",
-      "name": "OD-SAS",
-      "tagline": "Device test monitoring under controlled conditions.",
-      "summary": "OD-SAS monitors device and system behaviour during environmental testing — temperature tracking and xenon-arc sunlight simulation — so engineering teams get reliable, repeatable test data.",
-      "seoTitle": "OD-SAS: Environmental Test Monitoring Software",
-      "seoDescription": "OD-SAS monitors devices during environmental testing, tracking temperature and xenon-arc sunlight simulation so engineering teams get repeatable data.",
-      "hero": "/screenshots/odsas.webp",
-      "icon": "Gauge",
-      "features": [
-        "Temperature tracking",
-        "Xenon-arc sunlight simulation",
-        "Controlled environment replication",
-        "Test-run logging",
-        "Device behaviour reports"
-      ],
-      "primaryCta": {
-        "label": "Talk to us",
-        "href": "/contact?intent=odsas"
-      }
-    },
-    {
       "slug": "customer-loyalty",
       "name": "Customer Loyalty",
       "tagline": "Reward the parents who refer.",

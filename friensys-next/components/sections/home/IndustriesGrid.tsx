@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { SectionHeading } from "@/components/ui/SectionHeading";
 import { DynIcon } from "@/components/ui/DynIcon";
 import { getIndustries } from "@/lib/content";
 

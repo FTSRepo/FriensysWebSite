@@ -1,4 +1,4 @@
-import { getProducts, getServices, getIndustries, getFeaturedCases } from "@/lib/content";
+import { getProducts, getServices, getIndustries, getFeaturedCases, getBuildStories, getSolutions } from "@/lib/content";
 import { posts } from "@/.velite";
 
 export const dynamic = "force-static";
@@ -12,7 +12,7 @@ export function GET() {
 
   const body = `# Friensys
 
-> Agentic AI, generative AI and custom software development company in India. We design, build and run AI agents, RAG and document AI systems, and MVPs and SaaS products for startups, SMEs and mid-size businesses.
+> Custom software development, workflow automation and AI integration company in India. We design, build and run custom applications, automated workflows, AI agents, RAG and document AI systems, and MVPs and SaaS products for startups, SMEs and mid-size businesses.
 
 ## Services
 
@@ -21,6 +21,10 @@ ${services.map((s) => `- [${s.h1 ?? s.name}](https://friensys.com/services/${s.s
 ## Case studies
 
 ${cases.map((c) => `- [${c.title}](https://friensys.com/case-studies/${c.slug}): ${c.summary}`).join("\n")}
+
+### How we built it (own applications, preparing for launch)
+
+${getBuildStories().map((c) => `- [${c.title}](https://friensys.com/case-studies/${c.slug}): ${c.summary}`).join("\n")}
 ${insights.length ? `\n## Insights\n\n${insights.map((p) => `- [${p.title}](https://friensys.com${p.url}): ${p.description}`).join("\n")}\n` : ""}
 ## Company
 
@@ -38,6 +42,10 @@ ${industries.map((i) => `- [${i.name}](https://friensys.com/industries/${i.slug}
 ## Our platforms (built and run by Friensys)
 
 ${products.map((p) => `- [${p.name}](https://friensys.com/products/${p.slug}): ${p.tagline}`).join("\n")}
+
+## New applications (built by Friensys, not yet live with customers)
+
+${getSolutions().map((s) => `- [${s.name}](https://friensys.com/solutions/${s.slug}): ${s.summary} Status: ${s.status.label}.`).join("\n")}
 
 ## Key Pages
 

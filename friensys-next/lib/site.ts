@@ -2,7 +2,7 @@ export const site = {
   name: "Friensys",
   tagline: "AI that works inside your business.",
   description:
-    "Friensys builds agentic AI, generative AI and custom software for startups and SMEs in India, from MVP to production. Founder-led, 20+ years' experience.",
+    "Friensys builds custom software, workflow automation and AI integrations for startups and SMEs in India, from MVP to production. Founder-led, 20+ years' experience.",
   url: "https://friensys.com",
   ogImage: "/og/default.png",
   legalName: "Friensys Info Labs",

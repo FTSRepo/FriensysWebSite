@@ -3,21 +3,27 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Check } from "lucide-react";
-import { getFeaturedCases, getFeaturedCase, getProduct } from "@/lib/content";
+import { getFeaturedCases, getFeaturedCase, getBuildStories, getProduct, getSolution } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 import { buildBreadcrumbSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { AuroraButton } from "@/components/ui/AuroraButton";
+import { Badge } from "@/components/ui/Badge";
 import { CTASection } from "@/components/sections/shared/CTASection";
 
 type Props = { params: Promise<{ slug: string }> };
 
+function getStudy(slug: string) {
+  return getFeaturedCase(slug) ?? getBuildStories().find((c) => c.slug === slug);
+}
+
 export function generateStaticParams() {
-  return getFeaturedCases().map((c) => ({ slug: c.slug }));
+  return [...getFeaturedCases(), ...getBuildStories()].map((c) => ({ slug: c.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const study = getFeaturedCase(slug);
+  const study = getStudy(slug);
   if (!study) return {};
   return buildMetadata({
     title: `${study.client} Case Study`,
@@ -44,8 +50,9 @@ function Block({ title, items }: { title: string; items: string[] }) {
 
 export default async function CaseStudyPage({ params }: Props) {
   const { slug } = await params;
-  const study = getFeaturedCase(slug);
+  const study = getStudy(slug);
   if (!study) notFound();
+  const application = getSolution(slug);
   const products = study.products
     .map((p) => getProduct(p))
     .filter((p): p is NonNullable<typeof p> => Boolean(p));
@@ -87,6 +94,11 @@ export default async function CaseStudyPage({ params }: Props) {
               </p>
             </div>
           </div>
+          {application && (
+            <div className="mt-6">
+              <Badge variant="roadmap">{application.status.label}</Badge>
+            </div>
+          )}
           <h1 className="mt-8 text-4xl font-bold leading-tight text-text-primary sm:text-5xl">
             {study.title}
           </h1>
@@ -114,7 +126,13 @@ export default async function CaseStudyPage({ params }: Props) {
       <div className="mx-auto max-w-[1000px] space-y-16 px-4 py-20 sm:px-6 lg:px-8">
         <Block title="The challenge" items={study.challenge} />
         <Block title="What we built" items={study.solution} />
-        <Block title="The outcome" items={study.outcomes} />
+        <Block title={application ? "Where it stands today" : "The outcome"} items={study.outcomes} />
+
+        {application && (
+          <AuroraButton href={`/solutions/${application.slug}`}>
+            See how {application.name} works
+          </AuroraButton>
+        )}
 
         {study.quote && (
           <figure className="rounded-[var(--radius-xl)] border border-border-subtle bg-bg-elevated p-8 shadow-sm">

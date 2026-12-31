@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { getSchools, getCaseStudies, getFeaturedCases } from "@/lib/content";
+import { getSchools, getCaseStudies, getFeaturedCases, getBuildStories } from "@/lib/content";
 import { FeaturedCaseCard } from "@/components/marketing/FeaturedCaseCard";
 import { buildMetadata } from "@/lib/seo";
 import { CTASection } from "@/components/sections/shared/CTASection";
@@ -9,7 +9,7 @@ import { buildBreadcrumbSchema, buildOrganizationSchema } from "@/lib/schema";
 export const metadata = buildMetadata({
   title: "Case Studies & Clients",
   description:
-    "Friensys case studies: AI and custom software delivered for education, retail and manufacturing clients, with the problem, solution and measured outcome.",
+    "Friensys case studies in custom software, workflow automation and AI for education, retail, distribution and lending: the problem, the solution and the outcome.",
   path: "/case-studies",
 });
 
@@ -48,6 +48,23 @@ export default function CaseStudiesPage() {
           {featured.map((s) => (
             <FeaturedCaseCard key={s.slug} study={s} />
           ))}
+        </div>
+      </section>
+
+      <section className="border-t border-border-subtle py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-12 max-w-2xl">
+            <h2 className="mb-4 text-3xl font-bold text-text-primary">How we built it</h2>
+            <p className="text-text-secondary">
+              Workflow and AI projects from our own team that are preparing for launch: the problem,
+              the decisions we made and where each one stands today.
+            </p>
+          </div>
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {getBuildStories().map((s) => (
+              <FeaturedCaseCard key={s.slug} study={s} />
+            ))}
+          </div>
         </div>
       </section>
 

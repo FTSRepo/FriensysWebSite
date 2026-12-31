@@ -14,7 +14,7 @@ const schema = z.object({
   email: z.string().email("Enter a valid email address"),
   phone: z.string().optional(),
   schoolName: z.string().min(2, "Organisation name is required"),
-  intent: z.enum(["consultation", "ai", "software", "modernisation", "demo", "pricing", "support", "partnership", "other"]),
+  intent: z.enum(["consultation", "ai", "software", "workflow", "modernisation", "demo", "pricing", "support", "partnership", "other"]),
   message: z.string().min(10, "Message must be at least 10 characters"),
 });
 
@@ -25,8 +25,18 @@ const INTENT_FROM_URL: Record<string, FormData["intent"]> = {
   "agentic-ai": "ai",
   "ai-solutions": "ai",
   "custom-software": "software",
+  "workflow-automation": "workflow",
   "modernisation-support": "modernisation",
   consulting: "consultation",
+  "pricing-core": "pricing",
+  "pricing-growth": "pricing",
+  "pricing-custom-software": "pricing",
+  "pricing-enterprise-solutions": "pricing",
+  "pricing-workflow-automation": "pricing",
+  "pricing-ai-integration": "pricing",
+  "whatsapp-order-automation": "demo",
+  "lending-crm-operations": "demo",
+  "instagram-whatsapp-replies": "demo",
 };
 
 interface ContactFormProps {
@@ -35,8 +45,6 @@ interface ContactFormProps {
 
 export function ContactForm({ defaultIntent = "consultation" }: ContactFormProps) {
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
-  // Raw ?intent= value, kept for lead attribution (static export: read on the client).
-  const [source, setSource] = useState("");
 
   const {
     register,
@@ -52,12 +60,13 @@ export function ContactForm({ defaultIntent = "consultation" }: ContactFormProps
   useEffect(() => {
     const raw = new URLSearchParams(window.location.search).get("intent") ?? "";
     if (!raw) return;
-    setSource(raw);
     const mapped = INTENT_FROM_URL[raw] ?? schema.shape.intent.safeParse(raw).data;
     if (mapped) setValue("intent", mapped);
   }, [setValue]);
 
   async function onSubmit(data: FormData) {
+    // Raw ?intent= value, kept for lead attribution (static export: read on the client).
+    const source = new URLSearchParams(window.location.search).get("intent") ?? "";
     setStatus("sending");
     try {
       await sendContactEmail({
@@ -171,8 +180,9 @@ ${data.message}`,
           className="w-full rounded-[var(--radius-md)] border border-border-strong bg-bg-overlay px-4 py-2.5 text-sm text-text-primary focus:border-accent-primary focus:outline-none"
         >
           <option value="consultation">Free consultation</option>
-          <option value="ai">AI &amp; ML project</option>
           <option value="software">Custom software / MVP</option>
+          <option value="workflow">Workflow automation</option>
+          <option value="ai">AI integration / AI agents</option>
           <option value="modernisation">Modernisation, support or dedicated team</option>
           <option value="demo">Book a product demo</option>
           <option value="pricing">Get a pricing quote</option>

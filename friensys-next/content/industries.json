@@ -103,7 +103,6 @@
       "seoTitle": "Finance, Logistics & Manufacturing Software",
       "h1": "Software for Finance, Logistics & Manufacturing",
       "icon": "Factory",
-      "proof": "We built OD-SAS, a test-monitoring system for devices under controlled environmental conditions.",
       "hero": {
         "title": "Less paperwork. Earlier warnings. Better-timed buying.",
         "promise": "Where AI actually helps an industrial or financial SME isn't robots — it's paperwork and data. We automate POs, invoices and quotes, watch test and operations data for problems, and forecast what you'll need."
@@ -120,10 +119,10 @@
         { "title": "Demand & inventory forecasting", "body": "Forecasts from your own order history so you buy parts when you need them." }
       ],
       "tech": ["Python / FastAPI", ".NET", "SQL Server", "PostgreSQL", "IoT data pipelines", "Azure", "AWS"],
-      "relatedProducts": ["odsas"],
+      "relatedProducts": [],
       "faqs": [
         { "q": "We use Tally / an existing ERP. Can you work with it?", "a": "Yes. Document AI and forecasting sit beside your current system and exchange data with it." },
-        { "q": "Can you connect to our test equipment?", "a": "OD-SAS already captures device behaviour under controlled environmental test conditions; we scope integrations for other equipment case by case." }
+        { "q": "Can you connect to our test equipment?", "a": "It depends on how the equipment shares its data. We check that first, then scope each integration case by case." }
       ]
     }
   ]

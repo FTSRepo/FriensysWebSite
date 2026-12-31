@@ -7,9 +7,9 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { buildBreadcrumbSchema } from "@/lib/schema";
 
 export const metadata = buildMetadata({
-  title: "Services — AI, Custom Software, Modernisation & Consulting",
+  title: "Services: Custom Software, Workflow Automation & AI",
   description:
-    "AI & ML solutions, custom software and MVPs, modernisation and support, and technology consulting for startups, SMEs and mid-size businesses.",
+    "Custom software and MVPs, workflow automation, AI integration, modernisation and technology consulting for startups, SMEs and mid-size businesses.",
   path: "/services",
 });
 
@@ -36,7 +36,7 @@ export default function ServicesPage() {
       <section className="py-20 sm:py-24">
         <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
           <h1 className="max-w-3xl text-4xl font-bold leading-tight text-text-primary sm:text-5xl">
-            Build, modernise and add AI — with one accountable partner
+            Custom software, workflow automation and AI, from one accountable partner
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-text-secondary">
             From a startup&apos;s first MVP to the systems a mid-size business runs on, our team

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { getProducts, getServices, getIndustries, getFeaturedCases } from "@/lib/content";
+import { getProducts, getServices, getIndustries, getFeaturedCases, getBuildStories, getSolutions } from "@/lib/content";
 import { posts } from "@/.velite";
 
 export const dynamic = "force-static";
@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/about` },
     { url: `${BASE_URL}/contact` },
     { url: `${BASE_URL}/products` },
+    { url: `${BASE_URL}/solutions` },
     { url: `${BASE_URL}/school-erp` },
     { url: `${BASE_URL}/pricing` },
     { url: `${BASE_URL}/security` },
@@ -32,7 +33,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const detailRoutes: MetadataRoute.Sitemap = [
     ...getServices().map((s) => `/services/${s.slug}`),
     ...getIndustries().map((i) => `/industries/${i.slug}`),
-    ...getFeaturedCases().map((c) => `/case-studies/${c.slug}`),
+    ...getSolutions().map((s) => `/solutions/${s.slug}`),
+    ...[...getFeaturedCases(), ...getBuildStories()].map((c) => `/case-studies/${c.slug}`),
   ].map((path) => ({ url: `${BASE_URL}${path}` }));
 
   const blogRoutes: MetadataRoute.Sitemap = posts
