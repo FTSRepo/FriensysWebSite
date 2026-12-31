@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/about` },
     { url: `${BASE_URL}/contact` },
     { url: `${BASE_URL}/products` },
+    { url: `${BASE_URL}/how-we-build` },
     { url: `${BASE_URL}/solutions` },
     { url: `${BASE_URL}/school-erp` },
     { url: `${BASE_URL}/pricing` },

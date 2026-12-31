@@ -10,6 +10,7 @@
         { "label": "Modernisation & Support", "href": "/services/modernisation-support", "description": "Legacy upgrades, cloud, AMC and dedicated teams" },
         { "label": "Technology Consulting", "href": "/services/consulting", "description": "CTO-as-a-service, AI audits, architecture reviews" },
         { "label": "How we engage", "href": "/services#engagements", "description": "Audits, pilots, projects and dedicated teams" },
+        { "label": "How we build", "href": "/how-we-build", "description": "Development life cycle, DevOps and security" },
         { "label": "Our AI approach", "href": "/ai", "description": "Responsible AI principles and product AI roadmap" },
         { "label": "Pricing", "href": "/pricing", "description": "How each type of project is priced" }
       ]
@@ -49,6 +50,7 @@
       { "label": "Agentic AI", "href": "/services/agentic-ai" },
       { "label": "Modernisation & Support", "href": "/services/modernisation-support" },
       { "label": "Technology Consulting", "href": "/services/consulting" },
+      { "label": "How we build", "href": "/how-we-build" },
       { "label": "Our AI approach", "href": "/ai" },
       { "label": "Pricing", "href": "/pricing" }
     ],

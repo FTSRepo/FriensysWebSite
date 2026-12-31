@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { DynIcon } from "@/components/ui/DynIcon";
 import { getEngagements } from "@/lib/content";
@@ -31,6 +32,12 @@ export function HowWeWork({ id }: { id?: string }) {
             </li>
           ))}
         </ol>
+        <Link
+          href="/how-we-build"
+          className="mt-8 inline-block font-semibold text-accent-primary underline-offset-4 hover:underline"
+        >
+          See our development life cycle, DevOps and security →
+        </Link>
 
         <h3 className="mt-20 text-sm font-semibold uppercase tracking-widest text-text-muted">
           Ways to engage
