@@ -12,6 +12,7 @@ const pages = [
   { path: "/contact", h1: /talk to friensys/i },
   { path: "/security", h1: /security|data/i },
   { path: "/services", h1: /workflow automation/i },
+  { path: "/how-we-build", h1: /build, release and protect/i },
   { path: "/services/workflow-automation", h1: /workflow automation/i },
   { path: "/blog", h1: /blog|insights/i },
   { path: "/careers", h1: /build AI agents/i },

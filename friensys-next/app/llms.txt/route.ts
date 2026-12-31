@@ -53,6 +53,7 @@ ${getSolutions().map((s) => `- [${s.name}](https://friensys.com/solutions/${s.sl
 - [Services](https://friensys.com/services)
 - [Case studies](https://friensys.com/case-studies)
 - [AI & software engineering insights](https://friensys.com/blog)
+- [How we build: life cycle, DevOps and security](https://friensys.com/how-we-build)
 - [Our AI approach](https://friensys.com/ai)
 - [School ERP](https://friensys.com/school-erp)
 - [About](https://friensys.com/about)
