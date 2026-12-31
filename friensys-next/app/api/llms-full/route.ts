@@ -1,10 +1,11 @@
-import { getProducts, getModules } from "@/lib/content";
+import { getProducts, getModules, getSolutions } from "@/lib/content";
 import { posts } from "@/.velite";
 
 export const dynamic = "force-static";
 
 export function GET() {
   const products = getProducts();
+  const solutions = getSolutions();
   const moduleGroups = getModules();
   const blogPosts = [...posts]
     .filter((p) => p.published)
@@ -16,7 +17,7 @@ export function GET() {
 
 Friensys is a cloud-based School ERP (Enterprise Resource Planning) platform designed for Indian K-12 schools. It provides an integrated suite of modules for managing all aspects of school administration: fee collection, attendance tracking, academic records, timetable scheduling, library management, and parent communication.
 
-Founded in 2017, Friensys serves 300+ schools ranging from 200 to 3,000+ students. The platform is DPDPA-compliant and supports access from desktop, tablet, and mobile devices.
+Founded in 2017, Friensys serves 300+ schools ranging from 200 to 3,000+ students. The platform is DPDPA-aligned and supports access from desktop, tablet, and mobile devices.
 
 ## Products
 
@@ -27,6 +28,20 @@ Slug: ${p.slug}
 Tagline: ${p.tagline}
 Summary: ${p.summary}
 Features: ${p.features.join(", ")}
+`
+  )
+  .join("\n")}
+
+## CRM, AI and Workflow Applications
+
+${solutions
+  .map(
+    (s) => `### ${s.name}
+URL: https://friensys.com/solutions/${s.slug}
+For: ${s.sector}
+Summary: ${s.summary}
+Status: ${s.status.label}. ${s.status.detail}
+Capabilities: ${s.capabilities.flatMap((c) => c.points).join("; ")}
 `
   )
   .join("\n")}

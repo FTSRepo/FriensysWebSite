@@ -1,13 +1,14 @@
-import { getProducts } from "@/lib/content";
+import { getProducts, getSolutions } from "@/lib/content";
 
 export const dynamic = "force-static";
 
 export function GET() {
   const products = getProducts();
+  const solutions = getSolutions();
 
   const body = `# Friensys
 
-> Cloud-based school management ERP for Indian schools. Modules for fees, attendance, academics, timetable, library, and parent communication. DPDPA-aligned. AI-ready.
+> Cloud-based school management ERP for Indian schools. Modules for fees, attendance, academics, timetable, library, and parent communication. DPDPA-aligned. Friensys also builds CRM, AI and workflow applications for other businesses.
 
 ## Company
 
@@ -20,10 +21,17 @@ export function GET() {
 
 ${products.map((p) => `- [${p.name}](https://friensys.com/products/${p.slug}): ${p.tagline}`).join("\n")}
 
+## CRM, AI and Workflow Applications
+
+Friensys applications for businesses outside education.
+
+${solutions.map((s) => `- [${s.name}](https://friensys.com/solutions/${s.slug}): ${s.summary} Status: ${s.status.label}.`).join("\n")}
+
 ## Key Pages
 
 - [Home](https://friensys.com/)
 - [School ERP](https://friensys.com/school-erp)
+- [CRM, AI and Workflow Solutions](https://friensys.com/solutions)
 - [Pricing](https://friensys.com/pricing)
 - [About](https://friensys.com/about)
 - [Contact](https://friensys.com/contact)

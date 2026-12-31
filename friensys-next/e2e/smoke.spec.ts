@@ -5,16 +5,22 @@ const pages = [
   { path: "/school-erp", h1: /school ERP|management/i },
   { path: "/products", h1: /products|management needs/i },
   { path: "/ai", h1: /AI|school administrators/i },
-  { path: "/pricing", h1: /pricing|plans/i },
+  { path: "/solutions", h1: /CRM, AI and workflow/i },
+  { path: "/solutions/whatsapp-order-automation", h1: /WhatsApp Order Desk/i },
+  { path: "/solutions/lending-crm-operations", h1: /Lending CRM/i },
+  { path: "/solutions/instagram-whatsapp-replies", h1: /Social Comment Desk/i },
+  { path: "/pricing", h1: /two ways to start/i },
   { path: "/customers", h1: /customers|schools/i },
-  { path: "/about", h1: /about|our story/i },
-  { path: "/contact", h1: /contact|get in touch/i },
+  { path: "/about", h1: /built for Indian schools/i },
+  { path: "/contact", h1: /talk to friensys/i },
   { path: "/security", h1: /security|data/i },
   { path: "/services", h1: /services|software/i },
   { path: "/blog", h1: /blog|insights/i },
   { path: "/careers", h1: /careers|work/i },
   { path: "/legal/privacy-policy", h1: /privacy/i },
   { path: "/legal/terms-of-service", h1: /terms/i },
+  { path: "/legal/cancellation-policy", h1: /cancellation/i },
+  { path: "/legal/license", h1: /license/i },
   { path: "/legal/refund-policy", h1: /refund/i },
   { path: "/legal/dpdpa-compliance", h1: /dpdpa|compliance/i },
   { path: "/legal/cookie-policy", h1: /cookie/i },
@@ -41,7 +47,7 @@ for (const { path, h1 } of pages) {
 }
 
 test("product slug page renders", async ({ page }) => {
-  const response = await page.goto("/products/fee-management");
+  const response = await page.goto("/products/college-erp");
   expect(response?.status()).toBe(200);
   await expect(page.locator("h1").first()).toBeVisible();
 });

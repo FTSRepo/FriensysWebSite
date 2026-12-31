@@ -2,9 +2,8 @@ export const site = {
   name: "Friensys",
   tagline: "Operations-first. AI where it matters. DPDPA-aligned.",
   description:
-    "The AI-ready school ERP trusted by 300+ schools across India. Admissions to graduation: fees, attendance, report cards, parent comms — with admin-AI built in.",
+    "School ERP trusted by 300+ schools across India, plus CRM, AI and workflow software for distributors, lenders and brands.",
   url: "https://friensys.com",
-  ogImage: "/og/default.png",
   legalName: "Friensys Info Labs",
   address: {
     street: "Greater Noida West",

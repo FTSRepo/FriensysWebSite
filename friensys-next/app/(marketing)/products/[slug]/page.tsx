@@ -71,12 +71,18 @@ export default async function ProductPage({ params }: Props) {
               </div>
             </div>
             <div className="relative aspect-video overflow-hidden rounded-[var(--radius-lg)] border border-border-subtle bg-bg-elevated">
-              <Image
-                src={product.hero}
-                alt={`${product.name} screenshot`}
-                fill
-                className="object-cover object-top"
-              />
+              {product.hero ? (
+                <Image
+                  src={product.hero}
+                  alt={`${product.name} screenshot`}
+                  fill
+                  className="object-cover object-top"
+                />
+              ) : (
+                <div className="flex h-full items-center justify-center">
+                  <DynIcon name={product.icon} className="h-24 w-24 text-accent-primary" />
+                </div>
+              )}
             </div>
           </div>
         </div>

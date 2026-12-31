@@ -9,6 +9,9 @@ import {
   getStats,
   getFaqs,
   getModules,
+  getSolutions,
+  getSolution,
+  getSolutionPillars,
 } from "@/lib/content";
 
 describe("getProducts", () => {
@@ -91,11 +94,7 @@ describe("getFaqs", () => {
   });
 
   it("returns array for known key", () => {
-    const keys = Object.keys(
-      (getFaqs as unknown as { _data?: Record<string, unknown[]> })._data ?? {}
-    );
-    // Just verify the function doesn't throw for any call
-    expect(Array.isArray(getFaqs("pricing"))).toBe(true);
+    expect(getFaqs("pricing").length).toBeGreaterThan(0);
   });
 });
 
@@ -105,5 +104,28 @@ describe("getModules", () => {
     expect(groups.length).toBeGreaterThan(0);
     expect(groups[0].name).toBeTruthy();
     expect(Array.isArray(groups[0].modules)).toBe(true);
+  });
+});
+
+describe("getSolutions", () => {
+  it("has unique slugs that resolve", () => {
+    const slugs = getSolutions().map((s) => s.slug);
+    expect(slugs.length).toBeGreaterThan(0);
+    expect(new Set(slugs).size).toBe(slugs.length);
+    for (const slug of slugs) expect(getSolution(slug)?.slug).toBe(slug);
+    expect(getSolution("__no__")).toBeUndefined();
+  });
+
+  it("lists capabilities for exactly the areas each project claims", () => {
+    for (const s of getSolutions()) {
+      expect(s.capabilities.map((c) => c.area)).toEqual(s.areas);
+      expect(s.status.detail).toBeTruthy();
+    }
+  });
+
+  it("backs every pillar with at least one project", () => {
+    for (const p of getSolutionPillars()) {
+      expect(getSolutions().some((s) => s.areas.includes(p.area))).toBe(true);
+    }
   });
 });

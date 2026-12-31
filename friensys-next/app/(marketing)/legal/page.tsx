@@ -14,6 +14,8 @@ const order = [
   "terms-of-service",
   "privacy-policy",
   "refund-policy",
+  "cancellation-policy",
+  "license",
   "dpdpa-compliance",
   "cookie-policy",
   "acceptable-use",

@@ -3,7 +3,7 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { AuroraButton } from "@/components/ui/AuroraButton";
 import { sendContactEmail } from "@/lib/emailjs";
 import { site } from "@/lib/site";
@@ -12,8 +12,8 @@ const schema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
   email: z.string().email("Enter a valid email address"),
   phone: z.string().optional(),
-  schoolName: z.string().min(2, "School name is required"),
-  intent: z.enum(["demo", "pricing", "support", "partnership", "other"]),
+  schoolName: z.string().min(2, "School or organisation name is required"),
+  intent: z.enum(["demo", "pricing", "solutions", "support", "partnership", "other"]),
   message: z.string().min(10, "Message must be at least 10 characters"),
 });
 
@@ -30,11 +30,19 @@ export function ContactForm({ defaultIntent = "demo" }: ContactFormProps) {
     register,
     handleSubmit,
     reset,
+    setValue,
     formState: { errors },
   } = useForm<FormData>({
     resolver: zodResolver(schema),
     defaultValues: { intent: defaultIntent },
   });
+
+  // Preselect the topic from links such as /contact?intent=solutions or ?intent=pricing-core.
+  useEffect(() => {
+    const topic = new URLSearchParams(window.location.search).get("intent")?.split("-")[0];
+    const parsed = schema.shape.intent.safeParse(topic);
+    if (parsed.success) setValue("intent", parsed.data);
+  }, [setValue]);
 
   async function onSubmit(data: FormData) {
     setStatus("sending");
@@ -106,7 +114,7 @@ export function ContactForm({ defaultIntent = "demo" }: ContactFormProps) {
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <label htmlFor="school" className="block text-sm font-medium text-text-primary mb-1.5">
-            School name *
+            School or organisation *
           </label>
           <input
             id="school"
@@ -145,6 +153,7 @@ export function ContactForm({ defaultIntent = "demo" }: ContactFormProps) {
         >
           <option value="demo">Book a product demo</option>
           <option value="pricing">Get a pricing quote</option>
+          <option value="solutions">Discuss a CRM, AI or workflow project</option>
           <option value="support">Technical support</option>
           <option value="partnership">Partnership enquiry</option>
           <option value="other">Other</option>
@@ -160,7 +169,7 @@ export function ContactForm({ defaultIntent = "demo" }: ContactFormProps) {
           {...register("message")}
           rows={4}
           className="w-full rounded-[var(--radius-md)] border border-border-strong bg-bg-overlay px-4 py-2.5 text-sm text-text-primary placeholder:text-text-muted focus:border-accent-primary focus:outline-none resize-none"
-          placeholder="Tell us about your school — board, student count, what you need most."
+          placeholder="Tell us about your school or business, and what you need most."
         />
         {errors.message && (
           <p className="mt-1 text-xs text-danger" role="alert">

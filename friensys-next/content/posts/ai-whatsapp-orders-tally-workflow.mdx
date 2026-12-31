@@ -1,0 +1,56 @@
+---
+title: "WhatsApp Orders to Tally: Where AI Helps and Where Rules Should Decide"
+description: "How we designed a WhatsApp ordering system that reads voice notes and photos, but never lets AI set a price, skip a credit check or place an order."
+date: "2026-12-31"
+author: "Friensys Team"
+tags: ["ai", "crm", "workflow"]
+published: true
+---
+
+"Bhaiya, 2 bag atta aur 5 ghee bhej do."
+
+A distributor's customer sends that as a voice note. A person understands it at once. Then the slow part begins: finding the right item, checking the price, checking what the customer already owes, and typing it all into Tally.
+
+We built a system to take over that slow part. This is how we split the work between AI, fixed rules and people.
+
+## AI reads the message
+
+Customers don't fill in forms. They send voice notes, photos of handwritten lists, and text that mixes Hindi and English. Turning those into a list of items and quantities is a good job for AI.
+
+Matching is the second step. A customer says "ghee", while the catalogue holds a full product name and pack size. The system looks for the closest item in that distributor's own catalogue. If it can't find a match, it asks the customer.
+
+## Rules handle the money
+
+An AI model can produce a price that looks right and isn't. So in our design it never supplies one.
+
+- **Prices** come from the distributor's Tally data. An item without a verified price isn't quoted.
+- **Credit** is arithmetic: what the customer owes, plus orders not yet billed, plus this order, compared with their limit.
+- **Confirmation** is explicit. The customer sees a priced summary and taps Confirm. If prices change before they do, they get a new summary.
+
+The Confirm and Cancel buttons don't use AI at all. When the intent is already clear, a model only adds a way to get it wrong.
+
+## People handle the exceptions
+
+When an order goes over the credit limit, the system doesn't reject it. A good customer who is slightly over their limit is a judgement call, so a manager gets a task on their phone to approve or reject it. The customer is told the order is waiting for approval.
+
+The same goes for messages the system keeps failing to process. The customer gets a reply, and someone on the sales team gets a task.
+
+## Plan for the office PC being off
+
+Tally often runs on one Windows computer in the office. It gets switched off, and the internet drops.
+
+A small service on that computer collects approved orders and writes them into Tally. If Tally is closed, orders wait in a queue. Each one carries its own reference, so trying again doesn't create a second sales order.
+
+This part has no AI in it, and it matters just as much. An order that was understood perfectly and then entered twice is still a problem.
+
+## Three questions for your own workflow
+
+1. **Is the input messy?** Voice, photos and free text are good places for AI.
+2. **Does the answer have to be exact?** Prices, limits and balances belong to rules and your own records.
+3. **Would a reasonable person hesitate?** Send it to someone, with the facts they need to decide.
+
+## Where it stands
+
+Friensys WhatsApp Order Desk is built and has been tested with WhatsApp and Tally simulators. Checks with the live AI, WhatsApp and Tally services come next, as part of the first pilot.
+
+You can [see how the WhatsApp Order Desk works](/solutions/whatsapp-order-automation), or look at [our other CRM, AI and workflow applications](/solutions).

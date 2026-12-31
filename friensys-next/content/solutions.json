@@ -1,0 +1,222 @@
+{
+  "pillars": [
+    {
+      "area": "CRM",
+      "icon": "Users",
+      "title": "CRM that follows the whole relationship",
+      "body": "Most CRMs stop at the sale. We build ones that carry on through orders, payments, follow-ups and complaints, so your team sees one history for each customer.",
+      "points": [
+        "Enquiries with an owner, a status and a next follow-up date",
+        "Source tracking from first contact to conversion",
+        "Customer balances and credit limits next to the conversation",
+        "Complaints with deadlines and automatic escalation"
+      ]
+    },
+    {
+      "area": "AI",
+      "icon": "Brain",
+      "title": "AI that reads and drafts, not decides",
+      "body": "We use AI for what it does well: understanding voice notes, photos, mixed Hindi and English, and long case files. Prices, limits and approvals stay with fixed rules and people.",
+      "points": [
+        "Orders read from text, voice notes and photos",
+        "Case summaries that list risks and points to check",
+        "Suggested complaint category, urgency and draft reply",
+        "Personal details removed before case data reaches the AI"
+      ]
+    },
+    {
+      "area": "Workflow",
+      "icon": "Workflow",
+      "title": "Workflows that hold up on a bad day",
+      "body": "Internet drops, messages arrive twice and approvers go on leave. We design for that first, so an order isn't entered twice and a payment isn't released by one person alone.",
+      "points": [
+        "Approvals that need a second person",
+        "Tasks and alerts sent to the right role",
+        "Two-way sync with TallyPrime",
+        "Retries that don't create duplicates, with an audit trail"
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "slug": "whatsapp-order-automation",
+      "name": "WhatsApp Order Desk",
+      "tagline": "From a voice note to a Tally sales order.",
+      "summary": "Retailers order on WhatsApp by text, voice note or photo. The system prices the order from Tally, checks credit, gets approval if needed and writes the sales order back to TallyPrime.",
+      "sector": "Distributors and wholesalers",
+      "icon": "MessageSquare",
+      "areas": ["CRM", "AI", "Workflow"],
+      "status": {
+        "label": "Preparing for pilot",
+        "detail": "Built and tested with WhatsApp and Tally simulators. Checks with the live AI, WhatsApp and Tally services come next, as part of the first pilot."
+      },
+      "problem": "Orders reach a distributor as Hindi voice notes, photos of handwritten lists and half-finished messages. Someone retypes each one into Tally, checks the price and tries to remember who is over their credit limit. Mistakes surface at delivery.",
+      "steps": [
+        { "title": "The customer sends an order", "body": "Text, a voice note or a photo of a list, in English, Hindi or Hinglish. No app to install." },
+        { "title": "AI reads the items", "body": "It extracts products and quantities, then matches them to the distributor's own catalogue. If an item can't be matched, the customer is asked about it." },
+        { "title": "The customer confirms", "body": "They get a priced summary with Confirm, Edit and Cancel buttons. \"Ghee 5 kar do\" changes just that line." },
+        { "title": "Credit is checked", "body": "If the order takes the customer over their limit, a manager gets a task in the mobile app to approve or reject it." },
+        { "title": "Tally gets the sales order", "body": "A small Windows service writes it into TallyPrime. If the office PC is offline, orders wait and go through when it returns." },
+        { "title": "Everyone stays informed", "body": "The sales rep gets a dispatch task. The customer gets WhatsApp updates when the order is packed, dispatched and delivered." }
+      ],
+      "capabilities": [
+        {
+          "area": "CRM",
+          "points": [
+            "Customer list with balance, credit limit and assigned sales rep",
+            "New shops register on WhatsApp and a manager approves them",
+            "Customers check their balance, bills and order status in chat",
+            "Language preference and opt-out remembered for each customer"
+          ]
+        },
+        {
+          "area": "AI",
+          "points": [
+            "Speech-to-text for Hindi and Hinglish voice notes",
+            "Reads photos of handwritten and printed order lists",
+            "Matches everyday product names to catalogue items",
+            "Changes single lines of a draft order by text or voice"
+          ]
+        },
+        {
+          "area": "Workflow",
+          "points": [
+            "Credit approval, dispatch and delivery tasks by role",
+            "Two-way TallyPrime sync for stock, ledgers, bills and orders",
+            "Offline queue for unreliable office internet",
+            "Admin console and a mobile app in the distributor's branding"
+          ]
+        }
+      ],
+      "safeguards": [
+        { "title": "AI never sets a price", "body": "Prices come only from the distributor's Tally data. An item without a verified price isn't quoted." },
+        { "title": "Nothing is ordered by accident", "body": "An old button or a repeated tap can't place an order. If prices change before confirmation, the customer sees a new summary." },
+        { "title": "No duplicate entries", "body": "Every order carries its own reference into Tally, so a retry after a dropped connection doesn't create a second one." }
+      ],
+      "stack": ["WhatsApp Cloud API", "TallyPrime", "Gemini", "Sarvam AI", "FastAPI", "PostgreSQL + pgvector", "React Native"],
+      "faqs": [
+        { "q": "Do customers need to install an app?", "a": "No. They order from the WhatsApp they already use. The mobile app is for the distributor's team and dealers." },
+        { "q": "Does it replace Tally?", "a": "No. Tally stays the source of prices, stock and balances, and the accountant keeps raising invoices there. The system brings orders in and reads the results back." },
+        { "q": "What happens when the AI isn't sure?", "a": "It asks the customer. If a message keeps failing, the customer gets a reply and a member of the sales team gets a task to follow up." }
+      ]
+    },
+    {
+      "slug": "lending-crm-operations",
+      "name": "Lending CRM & Operations",
+      "tagline": "One system from first enquiry to final repayment.",
+      "summary": "A salary-linked lending platform that joins enquiries, applications, approvals, payouts, collections and complaints, with separate consoles for lenders, employers and borrowers.",
+      "sector": "Lenders and employers",
+      "icon": "Landmark",
+      "areas": ["CRM", "AI", "Workflow"],
+      "status": {
+        "label": "Working demo",
+        "detail": "The full journey runs today on demo data, with identity checks, credit bureau and payments simulated. Live provider connections and a lender's go-live are still ahead."
+      },
+      "problem": "A lender's customer passes through many hands: sales, credit, finance, collections and support. When each team keeps its own spreadsheet, follow-ups are missed, approvals can't be traced and the borrower has to explain everything again.",
+      "steps": [
+        { "title": "An enquiry arrives", "body": "From a public form or added by staff. It gets a status, an owner and a follow-up date, and its source is recorded." },
+        { "title": "The borrower applies", "body": "On web or mobile, with a clear view of where the application stands." },
+        { "title": "A credit officer reviews", "body": "Policy checks run by rule. AI can summarise the case, but the officer decides. Larger loans can need a second officer." },
+        { "title": "Two people release the money", "body": "One finance officer requests the payout and another approves it." },
+        { "title": "Repayments are collected", "body": "By salary deduction through the employer's portal, or by automatic debit." },
+        { "title": "Exceptions reach a person", "body": "Overdue loans go to a collector's queue. Complaints go to support, with deadlines and escalation." }
+      ],
+      "capabilities": [
+        {
+          "area": "CRM",
+          "points": [
+            "Enquiry follow-ups, ownership and conversion tracking",
+            "Acquisition sources with their own links and budgets",
+            "Collector desk with contact logs and promises to pay",
+            "Two-level complaint handling with a full message thread"
+          ]
+        },
+        {
+          "area": "AI",
+          "points": [
+            "Application summary with strengths, risks and open questions",
+            "Suggested complaint category and urgency",
+            "Draft replies that staff edit and send themselves",
+            "Off by default, and switched on separately for each lender"
+          ]
+        },
+        {
+          "area": "Workflow",
+          "points": [
+            "Two-person approval for payouts, waivers and settlements",
+            "Employer portal for staff lists and salary deductions",
+            "Overdue loans assigned to the collector with the fewest open cases",
+            "Portfolio, collections and performance reports with CSV export"
+          ]
+        }
+      ],
+      "safeguards": [
+        { "title": "AI has no vote", "body": "It doesn't recommend approving or rejecting a loan, and nothing it writes is applied or sent automatically." },
+        { "title": "Personal details stay out", "body": "Credit summaries use figures and categories, not names or account numbers. Identifying details in complaints are replaced with placeholders. What was sent is recorded for review." },
+        { "title": "Every lender is kept apart", "body": "Each lender's data is separated in the database itself, and important actions are written to an audit log." }
+      ],
+      "stack": ["Claude", "FastAPI", "PostgreSQL", "Next.js", "React Native", "Docker"],
+      "faqs": [
+        { "q": "Does the AI approve or reject loans?", "a": "No. Policy rules run the checks and a credit officer makes the decision. The AI prepares a summary to save reading time." },
+        { "q": "Can this work outside lending?", "a": "Yes, the patterns carry over. Enquiry follow-up, two-person approvals, case queues, complaint deadlines and audit trails suit most businesses that handle long customer cases." },
+        { "q": "Can we see it working?", "a": "Yes. We can walk you through the full journey on demo data, signed in as each role in turn." }
+      ]
+    },
+    {
+      "slug": "instagram-whatsapp-replies",
+      "name": "Social Comment Desk",
+      "tagline": "Answer Instagram comments from WhatsApp.",
+      "summary": "New Instagram comments arrive as WhatsApp alerts. Swipe to reply, and your answer is posted publicly under the comment.",
+      "sector": "Brands and creators",
+      "icon": "AtSign",
+      "areas": ["CRM", "Workflow"],
+      "status": {
+        "label": "First version built",
+        "detail": "The first version supports one Instagram account and one person replying. Testing with live Instagram and WhatsApp accounts is the next step."
+      },
+      "problem": "A buying question under a post is a lead, but only if someone sees it in time. Owners who live in WhatsApp all day don't want another inbox to check.",
+      "steps": [
+        { "title": "Someone comments", "body": "On a post or Reel, including replies inside a comment thread." },
+        { "title": "An alert reaches WhatsApp", "body": "It shows the comment and links to the post." },
+        { "title": "You swipe and reply", "body": "Type your answer as you would to any WhatsApp message." },
+        { "title": "The reply goes public", "body": "It's posted on Instagram under the right comment, and WhatsApp confirms it." }
+      ],
+      "capabilities": [
+        {
+          "area": "CRM",
+          "points": [
+            "Comments reach the person who can answer them",
+            "Each reply is tied to the exact comment",
+            "Only the chosen person can post replies",
+            "No new app or inbox to learn"
+          ]
+        },
+        {
+          "area": "Workflow",
+          "points": [
+            "Hourly alert limit for busy posts",
+            "Automatic retries when a service is down",
+            "Email alerts to your team when something fails",
+            "Settings page for accounts and keys, with keys encrypted"
+          ]
+        }
+      ],
+      "safeguards": [
+        { "title": "Built to post once", "body": "Before giving up on a failed reply, the system looks for it on Instagram instead of blindly posting again." },
+        { "title": "Verified messages only", "body": "Every incoming event is checked for a genuine signature. Messages from unknown numbers are ignored." },
+        { "title": "Your accounts stay yours", "body": "It is designed to run on your own Meta business account, so you keep control of access." }
+      ],
+      "stack": ["Instagram API", "WhatsApp Cloud API", "FastAPI", "PostgreSQL", "Docker"],
+      "faqs": [
+        { "q": "Does AI write the replies?", "a": "No. You write every reply. This application is about getting the comment to the right person and the answer back reliably." },
+        { "q": "Does it handle direct messages?", "a": "Not in this version. It covers public comments on posts and Reels, with text replies." }
+      ]
+    }
+  ],
+  "approach": [
+    { "title": "Start with one workflow", "body": "We follow one real process from start to finish with the people who do it, and agree what should change." },
+    { "title": "Write the rules down", "body": "Prices, limits and approvals become fixed rules you can read and check. AI works inside them." },
+    { "title": "Test the failures", "body": "We simulate outages, duplicates and wrong inputs before real customers or real money are involved." },
+    { "title": "Pilot, then widen", "body": "A small group uses it first. We fix what they find, then roll it out." }
+  ]
+}

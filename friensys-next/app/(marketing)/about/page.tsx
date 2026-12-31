@@ -36,6 +36,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <SectionHeading
+              as="h1"
               label="About"
               title="Built for Indian schools. From Greater Noida, since 2017."
               subtitle="We're Friensys Info Labs — the team behind the school ERP that 300+ schools across India use every single day."
@@ -57,7 +58,7 @@ export default function AboutPage() {
                 Friensys started with a simple frustration: Indian school administrators were spending 3+ hours every day on tasks that a well-designed system could automate in minutes. Fee reconciliation, attendance registers, report card printing — work that kept the principal away from teaching and parents.
               </p>
               <p className="mt-4 text-text-secondary leading-relaxed">
-                We built the first version for a single school in Greater Noida. By the end of year one, we had 10. By year four, we had 200. Today, 300+ schools across 12 states trust Friensys to run their daily operations.
+                We built the first version for a single school in Greater Noida. By the end of year one, we had 10. We reached 100 in 2019 and 200 in 2023. Today, 300+ schools across 12 states trust Friensys to run their daily operations.
               </p>
               <p className="mt-4 text-text-secondary leading-relaxed">
                 We are not a venture-backed startup optimizing for growth metrics. We are a product company with paying customers, a profitable business, and a product roadmap driven by what school principals actually ask us for.

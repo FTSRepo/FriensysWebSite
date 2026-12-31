@@ -88,7 +88,7 @@ export default async function BlogPostPage({ params }: Props) {
           <div className="mt-16 rounded-[var(--radius-lg)] border border-border-subtle bg-bg-elevated p-8 text-center">
             <p className="mb-4 font-semibold text-text-primary">Ready to see Friensys in action?</p>
             <p className="mb-6 text-sm text-text-secondary">
-              Book a personalised demo for your school — no sales pressure, just a look at the platform.
+              Book a personalised demo. No sales pressure, just a look at what we build.
             </p>
             <AuroraButton href="/contact?intent=demo">Request a demo</AuroraButton>
           </div>

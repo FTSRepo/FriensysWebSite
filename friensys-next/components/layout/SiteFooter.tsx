@@ -29,7 +29,8 @@ export function SiteFooter() {
             </p>
             <p className="text-xs text-text-muted leading-relaxed mb-5">
               Friensys is a school ERP platform serving 300+ schools across
-              India, built by Friensys Info Labs, Greater Noida, since 2017.
+              India. We also make CRM, AI and workflow applications for other
+              businesses. Built by Friensys Info Labs, Greater Noida, since 2017.
             </p>
             <div className="flex flex-wrap gap-2">
               <Badge variant="dpdpa">DPDPA aligned</Badge>
@@ -39,7 +40,7 @@ export function SiteFooter() {
           </div>
 
           {/* Nav columns grid */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-8 flex-1">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-8 flex-1">
             {(
               Object.entries(nav.footer) as [
                 string,

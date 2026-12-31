@@ -52,7 +52,7 @@ export function Testimonials() {
                 </blockquote>
                 <div className="mt-6 flex items-center gap-3">
                     <Image
-                    src={`/logos/${t.schoolLogo}`}
+                    src={t.schoolLogo}
                     alt={t.author}
                     width={32}
                     height={32}

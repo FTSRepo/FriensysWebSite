@@ -15,7 +15,6 @@
       "name": "College ERP",
       "tagline": "Built for higher-ed complexity.",
       "summary": "Department-level academic planning, credit-based grading, hostel + transport, alumni — designed for colleges and institutions.",
-      "hero": "/screenshots/college-erp.png",
       "icon": "School",
       "features": ["Academic Departments", "Credit-Based Grading", "Hostel Management", "Alumni Network", "Library + Labs", "Examination Cells"],
       "primaryCta": { "label": "Book a demo", "href": "/contact?intent=college-erp" }

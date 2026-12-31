@@ -7,9 +7,9 @@ import { TerminalStat } from "@/components/ui/TerminalStat";
 import { fadeUp, stagger } from "@/lib/motion";
 
 const heroStats = [
-  { value: "500+", label: "schools live" },
-  { value: "2M+", label: "students managed" },
-  { value: "99.9%", label: "uptime SLA" },
+  { value: "300+", label: "schools live" },
+  { value: "40+", label: "ERP modules" },
+  { value: "8+", label: "years in production" },
 ];
 
 export function Hero() {
@@ -46,8 +46,8 @@ export function Hero() {
             variants={fadeUp}
             className="mt-6 max-w-2xl text-lg text-text-secondary leading-relaxed"
           >
-            Friensys School ERP unifies admissions, academics, fees, payroll,
-            and AI-powered insights on one platform — purpose-built for Indian K‑12 schools.
+            Friensys School ERP unifies admissions, academics, fees and
+            payroll on one platform — purpose-built for Indian K‑12 schools.
           </motion.p>
 
           <motion.div

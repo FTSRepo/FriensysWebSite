@@ -2,14 +2,11 @@
 
 import { motion } from "framer-motion";
 import { LiveCounter } from "@/components/ui/LiveCounter";
+import { getStats } from "@/lib/content";
 import { fadeUp, stagger } from "@/lib/motion";
 
-const stats = [
-  { value: 500, suffix: "+", label: "Schools live" },
-  { value: 2000000, suffix: "+", label: "Students managed" },
-  { value: 99, suffix: "%", label: "Uptime SLA" },
-  { value: 18, suffix: " states", label: "Pan-India coverage" },
-];
+const { schools, modules, years, states } = getStats();
+const stats = [schools, modules, years, states];
 
 export function StatsCounter() {
   return (
@@ -24,7 +21,7 @@ export function StatsCounter() {
         >
           {stats.map((s) => (
             <motion.div key={s.label} variants={fadeUp}>
-              <LiveCounter value={s.value} suffix={s.suffix} label={s.label} />
+              <LiveCounter value={s.value} label={s.label} />
             </motion.div>
           ))}
         </motion.div>

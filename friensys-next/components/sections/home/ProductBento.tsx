@@ -5,7 +5,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { BentoCard } from "@/components/ui/BentoCard";
-import { Badge } from "@/components/ui/Badge";
 import { fadeUp, stagger } from "@/lib/motion";
 
 const featured = [
@@ -14,31 +13,34 @@ const featured = [
     name: "School ERP",
     tagline: "The complete school management system",
     screenshot: "/screenshots/school-erp-dashboard.png",
-    badge: null,
     large: true,
   },
   {
-    slug: "ai-suite",
-    name: "AI Suite",
-    tagline: "Predictive insights for smarter decisions",
-    screenshot: "/screenshots/ai-suite-dashboard.png",
-    badge: "new" as const,
+    slug: "school-app",
+    name: "School App",
+    tagline: "Your school, in every parent's pocket",
+    screenshot: "/screenshots/school-app.png",
     large: false,
   },
   {
-    slug: "fees-management",
-    name: "Fees & Finance",
-    tagline: "Automate collections, eliminate defaults",
-    screenshot: "/screenshots/fees-management-dashboard.png",
-    badge: null,
+    slug: "education-crm",
+    name: "Education CRM",
+    tagline: "Capture and follow up every admission lead",
+    screenshot: "/screenshots/education-crm.png",
     large: false,
   },
   {
-    slug: "kaksha",
-    name: "Kaksha LMS",
-    tagline: "Flipped classroom made effortless",
-    screenshot: "/screenshots/kaksha-dashboard.png",
-    badge: "live" as const,
+    slug: "escalation",
+    name: "Escalation Management",
+    tagline: "Track every parent complaint to resolution",
+    screenshot: "/screenshots/escalation.png",
+    large: false,
+  },
+  {
+    slug: "odsas",
+    name: "OD-SAS",
+    tagline: "Faculty substitution and leave, automated",
+    screenshot: "/screenshots/odsas.png",
     large: false,
   },
 ];
@@ -77,11 +79,6 @@ export function ProductBento() {
                       className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-bg-overlay/80 to-transparent" />
-                    {p.badge && (
-                      <div className="absolute right-3 top-3">
-                        <Badge variant={p.badge}>{p.badge === "new" ? "New" : "Live"}</Badge>
-                      </div>
-                    )}
                   </div>
                   <div className="p-5">
                     <h3 className="font-semibold text-text-primary">{p.name}</h3>

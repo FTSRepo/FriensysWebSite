@@ -10,9 +10,13 @@
         { "label": "Escalation", "href": "/products/escalation", "description": "Parent complaint routing + SLA" },
         { "label": "Customer Loyalty", "href": "/products/customer-loyalty", "description": "Referrals + alumni perks" },
         { "label": "Marketplace", "href": "/products/marketplace", "description": "School-branded storefront" },
-        { "label": "Education CRM", "href": "/products/education-crm", "description": "Admission lead nurture" }
+        { "label": "Education CRM", "href": "/products/education-crm", "description": "Admission lead nurture" },
+        { "label": "WhatsApp Order Desk", "href": "/solutions/whatsapp-order-automation", "description": "WhatsApp orders into Tally, for distributors" },
+        { "label": "Lending CRM & Operations", "href": "/solutions/lending-crm-operations", "description": "Enquiry to repayment, for lenders" },
+        { "label": "Social Comment Desk", "href": "/solutions/instagram-whatsapp-replies", "description": "Answer Instagram comments from WhatsApp" }
       ]
     },
+    { "label": "Solutions", "href": "/solutions" },
     { "label": "AI", "href": "/ai" },
     { "label": "Pricing", "href": "/pricing" },
     { "label": "Customers", "href": "/customers" },
@@ -26,7 +30,13 @@
       { "label": "School App", "href": "/products/school-app" },
       { "label": "AI Roadmap", "href": "/ai" }
     ],
-    "Solutions": [
+    "CRM, AI & Workflow": [
+      { "label": "Overview", "href": "/solutions" },
+      { "label": "WhatsApp Order Desk", "href": "/solutions/whatsapp-order-automation" },
+      { "label": "Lending CRM & Operations", "href": "/solutions/lending-crm-operations" },
+      { "label": "Social Comment Desk", "href": "/solutions/instagram-whatsapp-replies" }
+    ],
+    "Schools": [
       { "label": "CBSE Schools", "href": "/school-erp#cbse" },
       { "label": "ICSE Schools", "href": "/school-erp#icse" },
       { "label": "State Board", "href": "/school-erp#state" },

@@ -6,10 +6,11 @@ interface SectionHeadingProps {
   title: ReactNode;
   subtitle?: ReactNode;
   align?: "left" | "center";
+  as?: "h1" | "h2";
   className?: string;
 }
 
-export function SectionHeading({ label, title, subtitle, align = "center", className }: SectionHeadingProps) {
+export function SectionHeading({ label, title, subtitle, align = "center", as: Heading = "h2", className }: SectionHeadingProps) {
   return (
     <div className={cn("flex flex-col gap-3", align === "center" && "items-center text-center", className)}>
       {label && (
@@ -17,9 +18,9 @@ export function SectionHeading({ label, title, subtitle, align = "center", class
           {label}
         </span>
       )}
-      <h2 className="max-w-3xl text-3xl font-bold leading-tight text-text-primary sm:text-4xl lg:text-5xl">
+      <Heading className="max-w-3xl text-3xl font-bold leading-tight text-text-primary sm:text-4xl lg:text-5xl">
         {title}
-      </h2>
+      </Heading>
       {subtitle && (
         <p className="max-w-2xl text-base leading-relaxed text-text-secondary sm:text-lg">
           {subtitle}

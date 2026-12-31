@@ -17,7 +17,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 w-full bg-bg-base/80 backdrop-blur-md border-b border-border-subtle">
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
-        <div className="flex h-16 items-center justify-between gap-8">
+        <div className="flex h-16 items-center justify-between gap-4 lg:gap-8">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 flex-shrink-0">
             <Image
@@ -44,7 +44,7 @@ export function SiteHeader() {
                 >
                   <button
                     className={cn(
-                      "flex items-center gap-1 px-3 py-2 text-sm rounded-md transition-colors",
+                      "flex items-center gap-1 px-2 py-2 text-sm rounded-md lg:px-3 transition-colors",
                       megaOpen
                         ? "text-text-primary"
                         : "text-text-secondary hover:text-text-primary"
@@ -69,7 +69,7 @@ export function SiteHeader() {
                 <Link
                   key={item.label}
                   href={(item as { href: string }).href}
-                  className="px-3 py-2 text-sm text-text-secondary hover:text-text-primary transition-colors rounded-md"
+                  className="px-2 py-2 text-sm lg:px-3 text-text-secondary hover:text-text-primary transition-colors rounded-md"
                 >
                   {item.label}
                 </Link>

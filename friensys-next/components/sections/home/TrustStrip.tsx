@@ -8,7 +8,7 @@ export function TrustStrip() {
   return (
     <section className="border-y border-border-subtle bg-bg-elevated py-10 overflow-hidden">
       <p className="mb-6 text-center text-xs font-medium uppercase tracking-widest text-text-muted">
-        Trusted by 500+ schools across India
+        Trusted by 300+ schools across India
       </p>
       <div className="relative flex">
         <div
