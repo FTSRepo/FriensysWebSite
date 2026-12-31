@@ -21,7 +21,7 @@
         { "label": "Education", "href": "/industries/education", "description": "Schools, colleges and coaching institutes" },
         { "label": "Retail & E-commerce", "href": "/industries/retail", "description": "Retailers, distributors and D2C brands" },
         { "label": "Healthcare", "href": "/industries/healthcare", "description": "Clinics, hospitals and health-tech" },
-        { "label": "Finance, Logistics & Manufacturing", "href": "/industries/finance-logistics-manufacturing", "description": "Document AI, test data, forecasting" }
+        { "label": "Finance, Logistics & Manufacturing", "href": "/industries/finance-logistics-manufacturing", "description": "Document AI, workflows, forecasting" }
       ]
     },
     {

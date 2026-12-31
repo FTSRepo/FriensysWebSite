@@ -84,7 +84,7 @@ const productAi = [
 const faqs = [
   {
     q: "Is Friensys AI available today?",
-    a: "Not yet. These features are on our active roadmap. We're building on top of operational data already flowing through Friensys ERP — no new integrations required when they ship.",
+    a: "Some of it. AI-enabled attendance and AI grade-card generation are live. The features marked “Coming soon” are on our roadmap.",
   },
   {
     q: "Will AI features cost extra?",
@@ -92,11 +92,11 @@ const faqs = [
   },
   {
     q: "Does AI access student personal data?",
-    a: "No AI feature will process individually identifiable student data without explicit consent controls. All models will operate on aggregated or anonymised data by default.",
+    a: "Yes, some features need it. Attendance alerts and grade-card drafts work on individual student records. We process that data on the school's behalf under our Data Processing Agreement, and staff review the output.",
   },
   {
-    q: "How is this different from Kaksha or other ed-tech AI?",
-    a: "Competitor AI targets the student experience — adaptive learning, doubt resolution. Friensys AI targets the admin layer: forecasting, compliance, operational efficiency. Different buyer, different problem.",
+    q: "How is this different from other ed-tech AI?",
+    a: "Much of ed-tech AI is made for students, such as adaptive learning and doubt solving. Ours is made for the school office: attendance, report cards, fees and planning.",
   },
 ];
 
@@ -122,7 +122,7 @@ export default function AIPage() {
           </h1>
           <p className="mx-auto mb-8 max-w-2xl text-lg text-text-secondary">
             Non-technical buyers don&apos;t buy &ldquo;LLMs&rdquo;. They buy more admissions, fewer
-            late fees, faster procurement and fewer failed batches. We add AI to the software you
+            late fees and faster procurement. We add AI to the software you
             already depend on — one measured pilot at a time.
           </p>
           <div className="flex flex-col justify-center gap-3 sm:flex-row">

@@ -98,31 +98,31 @@
     {
       "slug": "finance-logistics-manufacturing",
       "name": "Finance, Logistics & Manufacturing",
-      "short": "Document AI, test-data monitoring and operations software for industrial and financial businesses.",
-      "seoDescription": "Document AI, test-data monitoring and operations software for finance, logistics and manufacturing firms. Less paperwork, earlier warnings, better buying.",
+      "short": "Document AI, workflow automation and operations software for industrial and financial businesses.",
+      "seoDescription": "Document AI, workflow automation and operations software for finance, logistics and manufacturing firms. Less paperwork, earlier warnings, better buying.",
       "seoTitle": "Finance, Logistics & Manufacturing Software",
       "h1": "Software for Finance, Logistics & Manufacturing",
       "icon": "Factory",
       "hero": {
         "title": "Less paperwork. Earlier warnings. Better-timed buying.",
-        "promise": "Where AI actually helps an industrial or financial SME isn't robots — it's paperwork and data. We automate POs, invoices and quotes, watch test and operations data for problems, and forecast what you'll need."
+        "promise": "Where AI actually helps an industrial or financial SME isn't robots — it's paperwork and data. We automate POs, invoices and quotes, move approvals along, and forecast what you'll need."
       },
       "problems": [
         "Purchase orders and supplier invoices matched by hand",
         "Supplier quotes compared in spreadsheets built from scratch each time",
-        "Quality problems found after a batch has already failed",
+        "Approvals stuck in someone's inbox",
         "Parts bought too early, or too late"
       ],
       "deliverables": [
         { "title": "PO, invoice & quote AI", "body": "Read POs, quotations and invoices and flag mismatches in price, quantity or terms before payment." },
-        { "title": "Test & quality monitoring", "body": "Capture device and test-run data, and spot unusual patterns early so engineers investigate before a batch fails." },
+        { "title": "Approval & payment workflows", "body": "Route requests by amount and role, ask a second person to approve payments, and keep a record of every decision." },
         { "title": "Demand & inventory forecasting", "body": "Forecasts from your own order history so you buy parts when you need them." }
       ],
-      "tech": ["Python / FastAPI", ".NET", "SQL Server", "PostgreSQL", "IoT data pipelines", "Azure", "AWS"],
+      "tech": ["Python / FastAPI", ".NET", "SQL Server", "PostgreSQL", "Azure", "AWS"],
       "relatedProducts": [],
       "faqs": [
         { "q": "We use Tally / an existing ERP. Can you work with it?", "a": "Yes. Document AI and forecasting sit beside your current system and exchange data with it." },
-        { "q": "Can you connect to our test equipment?", "a": "It depends on how the equipment shares its data. We check that first, then scope each integration case by case." }
+        { "q": "Where should we start?", "a": "With one process that happens often, such as matching supplier invoices to purchase orders. We agree the scope, the price and the result it should improve first." }
       ]
     }
   ]

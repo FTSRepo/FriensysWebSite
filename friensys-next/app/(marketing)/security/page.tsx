@@ -19,7 +19,7 @@ const controls = [
   {
     icon: Server,
     title: "AWS Mumbai (ap-south-1)",
-    body: "All customer data hosted in India — no cross-border transfer. Compliant with DPDPA §16 on data localisation.",
+    body: "All customer data is hosted in India, on AWS infrastructure in Mumbai.",
     badge: "dpdpa" as const,
   },
   {
@@ -43,7 +43,7 @@ const controls = [
   {
     icon: FileText,
     title: "DPDPA compliance posture",
-    body: "Aligned with India's Digital Personal Data Protection Act, 2023. Data Processing Agreements available on request. Consent management for parent data.",
+    body: "Aligned with India's Digital Personal Data Protection Act, 2023. Data Processing Agreements available on request.",
     badge: "dpdpa" as const,
   },
 ];
