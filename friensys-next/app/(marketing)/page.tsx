@@ -10,7 +10,6 @@ import { ProductBento } from "@/components/sections/home/ProductBento";
 import { SolutionsTeaser } from "@/components/sections/home/SolutionsTeaser";
 import { TrustStrip } from "@/components/sections/home/TrustStrip";
 import { WhyFriensys } from "@/components/sections/home/WhyFriensys";
-import { Leadership } from "@/components/sections/home/Leadership";
 import { Testimonials } from "@/components/sections/home/Testimonials";
 import { CTASection } from "@/components/sections/shared/CTASection";
 import { AgenticShowcase } from "@/components/sections/home/AgenticShowcase";
@@ -38,7 +37,6 @@ export default function HomePage() {
       <TrustStrip />
       <WhyFriensys />
       <CaseStudies />
-      <Leadership />
       <Testimonials />
       <CTASection />
     </>

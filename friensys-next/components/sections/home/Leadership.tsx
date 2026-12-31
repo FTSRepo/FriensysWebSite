@@ -2,7 +2,7 @@ import Image from "next/image";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { getTeam } from "@/lib/content";
 
-export function Leadership({ title = "Founder-led: AI and enterprise experience at the top" }: { title?: string }) {
+export function Leadership({ title }: { title: string }) {
   const team = getTeam();
   if (team.length === 0) return null;
 
