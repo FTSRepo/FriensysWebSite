@@ -1,8 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
 import Link from "next/link";
+import { Gift, GraduationCap, LifeBuoy, Users } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { BentoCard } from "@/components/ui/BentoCard";
 import { Badge } from "@/components/ui/Badge";
@@ -13,33 +13,29 @@ const featured = [
     slug: "school-erp",
     name: "School ERP",
     tagline: "Admissions, fees, exams and parent communication for 100+ institutions",
-    screenshot: "/screenshots/school-erp-dashboard.webp",
+    icon: GraduationCap,
     badge: "live" as const,
-    large: true,
   },
   {
     slug: "education-crm",
     name: "Education CRM",
     tagline: "Admission leads from every source, followed up in time",
-    screenshot: "/screenshots/education-crm.webp",
+    icon: Users,
     badge: null,
-    large: false,
   },
   {
     slug: "customer-loyalty",
     name: "Customer Loyalty",
     tagline: "Points, tiers, coupons and campaigns for retail",
-    screenshot: "/screenshots/customer-loyalty.webp",
+    icon: Gift,
     badge: null,
-    large: false,
   },
   {
     slug: "escalation",
     name: "Escalation System",
     tagline: "Ticket routing with SLA tracking",
-    screenshot: "/screenshots/escalation.webp",
+    icon: LifeBuoy,
     badge: null,
-    large: false,
   },
 ];
 
@@ -59,34 +55,22 @@ export function ProductBento() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
-          className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"
+          className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"
         >
           {featured.map((p) => (
-            <motion.div
-              key={p.slug}
-              variants={fadeUp}
-              className={p.large ? "sm:col-span-2 lg:col-span-2" : "col-span-1"}
-            >
-              <Link href={`/products/${p.slug}`}>
-                <BentoCard className="group h-full overflow-hidden p-0" glow>
-                  <div className="relative h-48 w-full overflow-hidden sm:h-56">
-                    <Image
-                      src={p.screenshot}
-                      alt={`${p.name} screenshot`}
-                      fill
-                      sizes={p.large ? "(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 66vw" : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"}
-                      className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
-                    />
-                                        {p.badge && (
-                      <div className="absolute right-3 top-3">
-                        <Badge variant={p.badge}>Live</Badge>
-                      </div>
-                    )}
+            <motion.div key={p.slug} variants={fadeUp}>
+              <Link href={`/products/${p.slug}`} className="group block h-full">
+                <BentoCard className="h-full" glow>
+                  <div className="mb-5 flex items-start justify-between gap-3">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-[var(--radius-md)] bg-accent-primary/10 text-accent-primary">
+                      <p.icon className="h-6 w-6" aria-hidden="true" />
+                    </div>
+                    {p.badge && <Badge variant={p.badge}>Live</Badge>}
                   </div>
-                  <div className="p-5">
-                    <h3 className="font-semibold text-text-primary">{p.name}</h3>
-                    <p className="mt-1 text-sm text-text-secondary">{p.tagline}</p>
-                  </div>
+                  <h3 className="text-lg font-semibold text-text-primary transition-colors group-hover:text-accent-primary">
+                    {p.name}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-text-secondary">{p.tagline}</p>
                 </BentoCard>
               </Link>
             </motion.div>

@@ -1,7 +1,7 @@
-import Image from "next/image";
-import { getSchools, getCaseStudies, getFeaturedCases, getBuildStories } from "@/lib/content";
+import { getCaseStudies, getFeaturedCases, getBuildStories } from "@/lib/content";
 import { FeaturedCaseCard } from "@/components/marketing/FeaturedCaseCard";
 import { buildMetadata } from "@/lib/seo";
+import { TrustStrip } from "@/components/sections/home/TrustStrip";
 import { CTASection } from "@/components/sections/shared/CTASection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { buildBreadcrumbSchema, buildOrganizationSchema } from "@/lib/schema";
@@ -14,7 +14,6 @@ export const metadata = buildMetadata({
 });
 
 export default function CaseStudiesPage() {
-  const schools = getSchools();
   const caseStudies = getCaseStudies();
   const featured = getFeaturedCases();
 
@@ -68,28 +67,7 @@ export default function CaseStudiesPage() {
         </div>
       </section>
 
-      <section className="bg-bg-elevated py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-3 gap-6 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 xl:grid-cols-8 items-center justify-items-center">
-            {schools.map((school) => (
-              <div
-                key={school.logo}
-                className="flex h-16 w-full items-center justify-center rounded-[var(--radius-md)] border border-border-subtle bg-bg-overlay p-3 transition-colors hover:border-border-strong"
-                title={school.name}
-              >
-                <Image
-                  src={school.logo}
-                  alt={school.name}
-                  width={80}
-                  height={32}
-                  style={{ width: "auto", height: "auto" }}
-                  className="max-h-8 max-w-full object-contain opacity-70 transition-opacity hover:opacity-100"
-                />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <TrustStrip />
 
       {caseStudies.length > 0 && (
         <section className="py-20">

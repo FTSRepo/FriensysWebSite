@@ -52,6 +52,16 @@ body {
   to { transform: translateX(-50%); }
 }
 
+.marquee { overflow: hidden; }
+.marquee-track { display: flex; width: max-content; animation: marquee 90s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee { overflow-x: auto; }
+  .marquee-track { animation: none; }
+  .marquee-track > [aria-hidden] { display: none; }
+}
+
 ::selection {
   background: color-mix(in oklab, var(--accent-primary) 35%, transparent);
   color: var(--text-primary);
