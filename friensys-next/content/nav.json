@@ -51,9 +51,7 @@
       { "label": "Agentic AI", "href": "/services/agentic-ai" },
       { "label": "Modernisation & Support", "href": "/services/modernisation-support" },
       { "label": "Technology Consulting", "href": "/services/consulting" },
-      { "label": "How we build", "href": "/how-we-build" },
-      { "label": "Our AI approach", "href": "/ai" },
-      { "label": "Pricing", "href": "/pricing" }
+      { "label": "Our AI approach", "href": "/ai" }
     ],
     "Industries": [
       { "label": "Education", "href": "/industries/education" },
@@ -71,7 +69,9 @@
     ],
     "Company": [
       { "label": "About", "href": "/about" },
+      { "label": "How we build", "href": "/how-we-build" },
       { "label": "Case studies", "href": "/case-studies" },
+      { "label": "Pricing", "href": "/pricing" },
       { "label": "Careers", "href": "/careers" },
       { "label": "Insights", "href": "/blog" },
       { "label": "Contact", "href": "/contact" }
@@ -81,7 +81,8 @@
       { "label": "Terms of Service", "href": "/legal/terms-of-service" },
       { "label": "Security", "href": "/security" },
       { "label": "DPDPA Compliance", "href": "/legal/dpdpa-compliance" },
-      { "label": "Refund Policy", "href": "/legal/refund-policy" }
+      { "label": "Refund Policy", "href": "/legal/refund-policy" },
+      { "label": "Cancellation Policy", "href": "/legal/cancellation-policy" }
     ]
   }
 }
